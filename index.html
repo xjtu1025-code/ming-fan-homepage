@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>范铭 Ming Fan | 西安交通大学网络空间安全学院</title>
+  <meta name="description" content="范铭，西安交通大学网络空间安全学院副教授。研究方向包括移动应用与隐私保护、人工智能安全、程序分析与软件安全。">
+  <meta name="theme-color" content="#fcf9f4">
+  <link rel="icon" type="image/svg+xml" href="./assets/seal.svg">
+  <link rel="preload" as="font" href="./assets/name.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#home" data-en="Skip to content">跳到正文</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V3M4 11l8-8 8 8"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24">
+      <rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6.5 8 6a1.6 1.6 0 0 0 2 0l8-6"/>
+    </symbol>
+    <symbol id="building" viewBox="0 0 24 24">
+      <path d="m2 8 10-5.5L22 8v1H2ZM5 12v6m4.7-6v6m4.6-6v6m4.7-6v6M2 21h20"/>
+    </symbol>
+    <symbol id="copy" viewBox="0 0 24 24">
+      <rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/>
+    </symbol>
+    <symbol id="globe" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M2.5 12h19"/>
+    </symbol>
+  </svg>
+
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="brand" href="#home">
+        <img src="./assets/seal.svg" width="40" height="40" alt="">
+        <span lang="en">Ming Fan</span>
+      </a>
+      <nav id="nav" aria-label="主导航" data-label="Main navigation">
+        <a href="#home" aria-current="location" data-en="Home">首页</a>
+        <a href="#research" data-en="Research">研究方向</a>
+        <a href="#publications" data-en="Publications">代表论文</a>
+        <a href="#honors" data-en="Honors">荣誉奖励</a>
+        <a href="#contact" data-en="Contact">联系方式</a>
+      </nav>
+      <div class="tools">
+        <button id="language" hidden aria-label="Switch to English" data-label="切换为中文">
+          <svg aria-hidden="true"><use href="#globe"/></svg><span data-en="中文">EN</span>
+        </button>
+        <button id="menu" hidden aria-expanded="false" aria-controls="nav" aria-label="导航菜单" data-label="Navigation menu">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/><path d="m4 4 16 16M20 4 4 20"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 个人信息。中文写在标签内，英文写在 data-en 中。 -->
+    <section id="home" class="hero" aria-labelledby="name">
+      <img class="landscape" src="./assets/xian.jpg" width="1774" height="887" alt="" fetchpriority="high">
+      <div class="wrap">
+        <div class="intro">
+          <h1 id="name"><span lang="zh-CN">范铭</span> <span lang="en">Ming Fan</span></h1>
+          <p class="role">
+            <span data-en="Associate Professor">副教授</span>
+            <span data-en="PhD &amp; Master’s Supervisor">博士生导师</span>
+            <span data-en="Master’s Supervisor">硕士生导师</span>
+          </p>
+          <p class="affiliation">
+            <svg aria-hidden="true"><use href="#building"/></svg>
+            <span data-en="School of Cyber Security, Xi’an Jiaotong University">西安交通大学　网络空间安全学院</span>
+          </p>
+          <div class="email-line">
+            <svg aria-hidden="true"><use href="#mail"/></svg>
+            <a href="mailto:mingfan@xjtu.edu.cn">mingfan@xjtu.edu.cn</a>
+            <button class="copy" hidden aria-label="复制邮箱地址" data-label="Copy email address">
+              <svg aria-hidden="true"><use href="#copy"/></svg>
+            </button>
+          </div>
+          <div class="profiles">
+            <a class="button" href="https://faculty.xjtu.edu.cn/mingfan/" target="_blank" rel="noopener noreferrer">
+              <span data-en="XJTU Profile">学校主页</span><svg aria-hidden="true"><use href="#external"/></svg>
+            </a>
+            <a href="https://dblp.org/pid/63/6525-2.html" target="_blank" rel="noopener noreferrer">
+              DBLP<svg aria-hidden="true"><use href="#external"/></svg>
+            </a>
+            <a href="https://orcid.org/0000-0002-9327-0987" target="_blank" rel="noopener noreferrer">
+              ORCID<svg aria-hidden="true"><use href="#external"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 每个方向直接跳到对应的论文列表。 -->
+    <section id="research" class="wrap block" aria-labelledby="research-heading">
+      <h2 id="research-heading"><span data-en="Research Interests">研究方向</span><small lang="en">Research Interests</small></h2>
+      <div class="topics">
+        <a class="topic" href="#publications" data-topic="mobile">
+          <svg class="drawing" aria-hidden="true" viewBox="0 0 56 56">
+            <path d="M34 23V9q0-4-4-4H12Q8 5 8 9v36q0 4 4 4h15M17 10h8M19 44h4"/>
+            <path class="tint" d="M38 22q6 4 13 5v7q0 11-13 17-13-6-13-17v-7q7-1 13-5Z"/>
+            <path d="m32.5 36 4 4 7.5-8"/>
+          </svg>
+          <div>
+            <h3 data-en="Mobile Privacy">移动应用与隐私保护</h3>
+            <p data-en="I study how apps and mini-programs request permissions and whether they collect or share personal data without consent.">分析移动应用与小程序的权限使用，识别未经用户同意的数据收集与传输行为。</p>
+          </div>
+        </a>
+        <a class="topic" href="#publications" data-topic="ai">
+          <svg class="drawing" aria-hidden="true" viewBox="0 0 56 56">
+            <path d="M28 10v36M26 11C24 2 13 5 13 14 5 14 4 25 8 28 2 33 7 43 14 42c0 10 12 11 14 4 2 7 14 6 14-4 7 1 12-9 6-14 4-3 3-14-5-14 0-9-11-12-15-3Z"/>
+            <path d="M13 14q0 7 6 7m-5 21q0-8 6-8m23-20q0 7-6 7m5 21q0-8-6-8M8 28h6m28 0h6"/>
+            <g class="tint"><circle cx="20" cy="21" r="2.3"/><circle cx="20" cy="34" r="2.3"/><circle cx="36" cy="21" r="2.3"/><circle cx="36" cy="34" r="2.3"/></g>
+          </svg>
+          <div>
+            <h3 data-en="AI Security">人工智能安全</h3>
+            <p data-en="I study inputs that trigger unexpected behavior in language models, and test the reliability of malware classifiers.">识别触发语言模型异常行为的输入，评估恶意软件检测模型的鲁棒性。</p>
+          </div>
+        </a>
+        <a class="topic" href="#publications" data-topic="software">
+          <svg class="drawing" aria-hidden="true" viewBox="0 0 56 56">
+            <rect x="4" y="8" width="48" height="40" rx="4"/>
+            <path d="M4 18h48M10 13h1m4 0h1m4 0h1M19 27l-7 6 7 6m18-12 7 6-7 6m-6-15-6 18"/>
+          </svg>
+          <div>
+            <h3 data-en="Software Security">程序分析与软件安全</h3>
+            <p data-en="I compare source code with compiled programs to trace code reuse and determine whether a security fix is present.">对比源代码与二进制程序，追踪代码复用，判断软件是否包含安全补丁。</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section id="publications" class="block" aria-labelledby="publications-heading">
+      <div class="wrap">
+        <div class="section-bar">
+          <h2 id="publications-heading"><span data-en="Selected Publications">代表论文</span><small lang="en">Selected Publications</small></h2>
+          <a class="more" href="https://faculty.xjtu.edu.cn/mingfan/zh_CN/zhym/995659/list/index.htm" target="_blank" rel="noopener noreferrer">
+            <span data-en="Full list">全部论文</span><svg aria-hidden="true"><use href="#external"/></svg>
+          </a>
+        </div>
+        <div class="filters" role="group" aria-label="按研究方向筛选论文" data-label="Filter papers by topic" hidden>
+          <button data-filter="all" aria-pressed="true" data-en="All">全部</button>
+          <button data-filter="mobile" aria-pressed="false" data-en="Privacy">移动隐私</button>
+          <button data-filter="ai" aria-pressed="false" data-en="AI Security">人工智能安全</button>
+          <button data-filter="software" aria-pressed="false" data-en="Software">软件安全</button>
+        </div>
+        <span id="count" role="status" class="visually-hidden"></span>
+        <!-- 复制一条 li 即可增加论文。data-area 对应上面的 data-filter。 -->
+        <ol class="papers" lang="en">
+          <li data-area="mobile">
+            <a href="https://doi.org/10.1145/3744916.3773154" target="_blank" rel="noopener noreferrer">
+              <div class="venue">ICSE <time>2026</time></div>
+              <div>
+                <h3>WhisperCatcher: Demystifying Unauthorized and Encrypted Private Data Transmission in Android Applications</h3>
+                <p>Zhaoyu Qiu, <strong>Ming Fan</strong>, Bocan Ma, Yutian Tang, Lei Xue, Haijun Wang, Ting Liu</p>
+              </div>
+              <svg aria-hidden="true"><use href="#external"/></svg>
+            </a>
+          </li>
+          <li data-area="software">
+            <a href="https://doi.org/10.1145/3803807" target="_blank" rel="noopener noreferrer">
+              <div class="venue">ACM TOSEM <time>2026</time></div>
+              <div>
+                <h3>Towards an Oracle for Binary Decomposition Under Compilation Variance</h3>
+                <p>Ang Jia, He Jiang, Zhilei Ren, Xiaochen Li, Zhipeng Yang, Yaxin Duan, <strong>Ming Fan</strong>, Ting Liu</p>
+              </div>
+              <svg aria-hidden="true"><use href="#external"/></svg>
+            </a>
+          </li>
+          <li data-area="ai">
+            <a href="https://doi.org/10.1109/TIFS.2025.3639962" target="_blank" rel="noopener noreferrer">
+              <div class="venue">IEEE TIFS <time>2025</time></div>
+              <div>
+                <h3>Interpretable Defense Against Structural Adversarial Attacks on Android Malware Detection</h3>
+                <p>Wenying Wei, Kaifa Zhao, Hao Zhou, Jianfeng Li, Shuohan Wu, <strong>Ming Fan</strong>, Xiapu Luo, Ting Wang, Kai Zhou, Ting Liu, Yuzhe Tang</p>
+              </div>
+              <svg aria-hidden="true"><use href="#external"/></svg>
+            </a>
+          </li>
+          <li data-area="mobile">
+            <a href="https://doi.org/10.1145/3691620.3695534" target="_blank" rel="noopener noreferrer">
+              <div class="venue">ASE <time>2024</time></div>
+              <div>
+                <h3>MiniChecker: Detecting Data Privacy Risk of Abusive Permission Request Behavior in Mini-Programs</h3>
+                <p>Yin Wang, <strong>Ming Fan</strong>, Hao Zhou, Haijun Wang, Wuxia Jin, Jiajia Li, Wenbo Chen, Shijie Li, Yu Zhang, Deqiang Han, Ting Liu</p>
+              </div>
+              <svg aria-hidden="true"><use href="#external"/></svg>
+            </a>
+          </li>
+          <li data-area="ai">
+            <a href="https://doi.org/10.1109/TIFS.2024.3376968" target="_blank" rel="noopener noreferrer">
+              <div class="venue">IEEE TIFS <time>2024</time></div>
+              <div>
+                <h3>BDMMT: Backdoor Sample Detection for Language Models Through Model Mutation Testing</h3>
+                <p>Jiali Wei, <strong>Ming Fan</strong>, Wenjing Jiao, Wuxia Jin, Ting Liu</p>
+              </div>
+              <svg aria-hidden="true"><use href="#external"/></svg>
+            </a>
+          </li>
+          <li data-area="software">
+            <a href="https://doi.org/10.1145/3597503.3639080" target="_blank" rel="noopener noreferrer">
+              <div class="venue">ICSE <time>2024</time></div>
+              <div>
+                <h3>Cross-Inlining Binary Function Similarity Detection</h3>
+                <p>Ang Jia, <strong>Ming Fan</strong>, Xi Xu, Wuxia Jin, Haijun Wang, Ting Liu</p>
+              </div>
+              <svg aria-hidden="true"><use href="#external"/></svg>
+            </a>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="honors" class="wrap block" aria-labelledby="honors-heading">
+      <div class="section-bar">
+        <h2 id="honors-heading"><span data-en="Selected Honors">荣誉奖励</span><small lang="en">Selected Honors</small></h2>
+        <a class="more" href="https://faculty.xjtu.edu.cn/mingfan/zh_CN/zdylm/995670/list/index.htm" target="_blank" rel="noopener noreferrer">
+          <span data-en="More honors">更多荣誉</span><svg aria-hidden="true"><use href="#external"/></svg>
+        </a>
+      </div>
+      <ul class="honors">
+        <li><time>2026</time><a href="https://conf.researchr.org/details/icse-2026/icse-2026-research-track/112/WhisperCatcher-Demystifying-Unauthorized-and-Encrypted-Private-Data-Transmission-in-" target="_blank" rel="noopener noreferrer">
+          <span data-en="ICSE Distinguished Paper Award for WhisperCatcher">ICSE 杰出论文奖 · WhisperCatcher</span><svg aria-hidden="true"><use href="#external"/></svg>
+        </a></li>
+        <li><time>2024</time><a href="https://conf.researchr.org/info/ase-2024/awards" target="_blank" rel="noopener noreferrer">
+          <span data-en="ASE Distinguished Paper Award for MiniChecker">ASE 杰出论文奖 · MiniChecker</span><svg aria-hidden="true"><use href="#external"/></svg>
+        </a></li>
+        <li><time>2023</time><span data-en="Best Paper Award, ACM CCS Workshop on Secure and Trustworthy Superapps (SaTS)">ACM CCS 研讨会 SaTS 最佳论文奖</span></li>
+        <li><time>2022</time><span data-en="First Prize in Natural Sciences, Ministry of Education of China (third contributor)">教育部自然科学一等奖（排名第三）</span></li>
+        <li><time>2021</time><span data-en="QRS Best Paper Award">QRS 最佳论文奖</span></li>
+      </ul>
+    </section>
+
+    <section id="contact" class="block" aria-labelledby="contact-heading">
+      <div class="wrap contact-content">
+        <div>
+          <h2 id="contact-heading"><span data-en="Contact">联系方式</span><small lang="en">Contact</small></h2>
+          <p data-en="I welcome research collaborations and inquiries from prospective graduate students and undergraduate interns. Please tell me a little about your interests when you write.">欢迎来信交流研究与合作。对课题组感兴趣的硕士、博士申请人和本科实习生，也欢迎在邮件中介绍自己的研究兴趣与经历。</p>
+        </div>
+        <div class="email-line">
+          <svg aria-hidden="true"><use href="#mail"/></svg>
+          <a href="mailto:mingfan@xjtu.edu.cn">mingfan@xjtu.edu.cn</a>
+          <button class="copy" hidden aria-label="复制邮箱地址" data-label="Copy email address">
+            <svg aria-hidden="true"><use href="#copy"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <span>© Ming Fan <span aria-hidden="true">·</span> <span data-en="Xi’an Jiaotong University">西安交通大学</span></span>
+      <a href="#home"><span data-en="Back to top">返回顶部</span><svg aria-hidden="true"><use href="#up"/></svg></a>
+    </div>
+  </footer>
+  <div id="notice" role="status"></div>
+</body>
+</html>
