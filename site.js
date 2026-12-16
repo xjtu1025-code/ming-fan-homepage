@@ -108,19 +108,48 @@
     const filters = [...document.querySelectorAll('[data-filter]')];
     const query = document.querySelector('#paper-query');
     const year = document.querySelector('#paper-year');
+    const choices = [...document.querySelectorAll('.paper-facets input')];
     const reset = document.querySelector('#clear-papers');
     const normalize = text => text.normalize('NFKC').toLowerCase().replace(/[\s\p{P}]/gu, '');
-    const index = new Map(papers.map(paper => [paper, {
-      areas: paper.dataset.area.split(' '),
-      year: paper.querySelector('time').textContent,
-      text: normalize([paper.textContent, paper.dataset.alias,
-        ...Array.from(paper.querySelectorAll('[data-en]'), el => el.dataset.en)
-      ].join(' '))
-    }]));
+    const index = new Map(papers.map(paper => {
+      const author = paper.querySelector('p strong');
+      const badge = paper.querySelector('.rank');
+      // Use the highlighted name and its own asterisk, including in Chinese author lists.
+      const roles = [];
+      if (author.parentElement.textContent.trimStart().startsWith(author.textContent)) roles.push('first');
+      if (author.nextSibling?.textContent.trimStart().startsWith('*')) roles.push('corresponding');
+      return [paper, {
+        roles,
+        grade: badge.dataset.ccf || badge.textContent.replace(/^CCF /, ''),
+        areas: paper.dataset.area.split(' '),
+        year: paper.querySelector('time').textContent,
+        text: normalize([paper.textContent, paper.dataset.alias,
+          ...Array.from(paper.querySelectorAll('[data-en]'), el => el.dataset.en)
+        ].join(' '))
+      }];
+    }));
     const years = new Set([...index.values()].map(entry => entry.year));
     [...years].sort().reverse().forEach(value => year.add(new Option(value, value)));
+    if (years.has(params.get('year'))) year.value = params.get('year');
+    for (const input of choices) {
+      input.checked = (params.get(input.name) || '').split(',').includes(input.value);
+    }
     let topic = filters.find(b => b.dataset.filter === params.get('topic'))?.dataset.filter || 'all';
-    function render() {
+    function checked(name) {
+      return choices.filter(input => input.name === name && input.checked).map(input => input.value);
+    }
+    function render(syncUrl = false) {
+      const roles = checked('role');
+      const grades = checked('ccf');
+      if (syncUrl && location.protocol !== 'file:') {
+        const url = new URL(location.href);
+        const state = { topic: topic === 'all' ? '' : topic, year: year.value, role: roles.join(','), ccf: grades.join(',') };
+        for (const [name, value] of Object.entries(state)) {
+          if (value) url.searchParams.set(name, value);
+          else url.searchParams.delete(name);
+        }
+        history.replaceState(null, '', url);
+      }
       query.placeholder = english() ? 'Title, author or venue' : '题名、作者、会议或期刊';
       filters.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.filter === topic)));
       // Keep a CCF grade together so “CCF A” cannot match an A in a title.
@@ -130,32 +159,29 @@
         const entry = index.get(paper);
         const selected = topic === 'selected' ? paper.hasAttribute('data-selected') : entry.areas.includes(topic);
         return (topic === 'all' || selected) && (!year.value || year.value === entry.year)
+          && (!roles.length || roles.some(role => entry.roles.includes(role)))
+          && (!grades.length || grades.includes(entry.grade))
           && terms.every(term => entry.text.includes(term));
       }, '#count', 'publication', '篇');
-      reset.hidden = !(terms.length || year.value || topic !== 'all');
+      reset.hidden = !(query.value || year.value || roles.length || grades.length || topic !== 'all');
       document.querySelector('.no-results').hidden = count !== 0;
     }
-    function setTopic(value) {
-      topic = value;
-      if (location.protocol !== 'file:') {
-        const url = new URL(location.href);
-        if (topic === 'all') url.searchParams.delete('topic');
-        else url.searchParams.set('topic', topic);
-        history.replaceState(null, '', url);
-      }
-      render();
-    }
-    filters.forEach(b => b.addEventListener('click', () => setTopic(b.dataset.filter)));
-    query.addEventListener('input', render);
-    year.addEventListener('change', render);
+    filters.forEach(b => b.addEventListener('click', () => {
+      topic = b.dataset.filter;
+      render(true);
+    }));
+    query.addEventListener('input', () => render());
+    for (const input of [year, ...choices]) input.addEventListener('change', () => render(true));
     reset.addEventListener('click', () => {
       query.value = '';
       year.value = '';
-      setTopic('all');
+      choices.forEach(input => { input.checked = false; });
+      topic = 'all';
+      render(true);
       query.focus({preventScroll: true});
     });
-    language.addEventListener('click', render);
-    window.addEventListener('pageshow', render);
+    language.addEventListener('click', () => render());
+    window.addEventListener('pageshow', () => render());
     render();
   }
   if (page === 'index') initHonors();

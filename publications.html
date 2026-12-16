@@ -7,8 +7,8 @@
   <meta name="description" content="西安交通大学网络空间安全学院范铭 · 学术论文">
   <meta name="theme-color" content="#fcf9f4">
   <link rel="icon" type="image/svg+xml" href="./assets/seal.svg">
-  <link rel="stylesheet" href="./style.css?v=7">
-  <script defer src="./site.js?v=6"></script>
+  <link rel="stylesheet" href="./style.css?v=8">
+  <script defer src="./site.js?v=7"></script>
 </head>
 <body data-page="publications">
   <a class="skip" href="#main" data-en="Skip to content">跳到正文</a>
@@ -72,6 +72,27 @@
               <input type="search" id="paper-query" aria-label="搜索论文" data-label="Search publications" placeholder="题名、作者、会议或期刊" autocomplete="off">
             </label>
             <select id="paper-year" aria-label="发表年份" data-label="Publication year"><option value="" data-en="All years">全部年份</option></select>
+          </div>
+          <div class="paper-facets">
+            <div class="facet" role="group" aria-labelledby="role-label">
+              <span id="role-label" data-en="Authorship">作者身份</span>
+              <div class="choices">
+                <label><input type="checkbox" name="role" value="first"><span data-en="First author">第一作者</span></label>
+                <label><input type="checkbox" name="role" value="corresponding"><span data-en="Corresponding author">通讯作者</span></label>
+              </div>
+            </div>
+            <div class="facet" role="group" aria-labelledby="ccf-label">
+              <span id="ccf-label" data-en="CCF rank">CCF 等级</span>
+              <div class="choices">
+                <label><input type="checkbox" name="ccf" value="A">A</label>
+                <label><input type="checkbox" name="ccf" value="B">B</label>
+                <label><input type="checkbox" name="ccf" value="C">C</label>
+                <label><input type="checkbox" name="ccf" value="T1">T1</label>
+                <label><input type="checkbox" name="ccf" value="T2">T2</label>
+                <label><input type="checkbox" name="ccf" value="main"><span data-en="Main conference rank only">仅主会分级</span></label>
+                <label><input type="checkbox" name="ccf" value="unranked"><span data-en="Unranked">未收录</span></label>
+              </div>
+            </div>
           </div>
         </div>
         <div class="paper-summary" hidden>
@@ -161,7 +182,7 @@
             </div>
           </li>
           <li id="majd" data-area="ai" data-alias="多智能体 越狱防御 最佳创意奖" lang="en">
-            <div class="venue">APSEC-ERA <time>2025</time> <span class="rank" data-en="CCF C (main conference)">主会 CCF C</span></div>
+            <div class="venue">APSEC-ERA <time>2025</time> <span class="rank" data-ccf="main" data-en="CCF C (main conference)">主会 CCF C</span></div>
             <div>
               <h3>MAJD: Intent-Aware Multi-Agent Framework for Jailbreak Defense</h3>
               <p>Jigang Xie, Zhengfan Wang, Junchao He, Wenjing Jiao, Pengfei Dang, Yadong Zhou, Wei Zhang, <strong>Ming Fan</strong></p>
@@ -315,7 +336,7 @@
             </div>
           </li>
           <li data-area="mobile" lang="en">
-            <div class="venue">SaTS <time>2023</time> <span class="rank" data-en="Not ranked by CCF">CCF 未收录</span></div>
+            <div class="venue">SaTS <time>2023</time> <span class="rank" data-ccf="unranked" data-en="Not ranked by CCF">CCF 未收录</span></div>
             <div>
               <h3>MUID: Detecting Sensitive User Inputs in Miniapp Ecosystems</h3>
               <p>Ziqiang Yan, <strong>Ming Fan</strong>*, Yin Wang, Jifei Shi, Haoran Wang, Ting Liu</p>
@@ -412,7 +433,7 @@
             </div>
           </li>
           <li data-area="ai software" lang="en">
-            <div class="venue">ICSE-SEIP <time>2022</time> <span class="rank" data-en="CCF A (main conference)">主会 CCF A</span></div>
+            <div class="venue">ICSE-SEIP <time>2022</time> <span class="rank" data-ccf="main" data-en="CCF A (main conference)">主会 CCF A</span></div>
             <div>
               <h3>Testing Machine Learning Systems in Industry: An Empirical Study</h3>
               <p>Shuyue Li, Jiaqi Guo, Jian-Guang Lou, <strong>Ming Fan</strong>, Ting Liu, Dongmei Zhang</p>
@@ -439,7 +460,7 @@
             <div class="venue">IEEE TIFS <time>2021</time> <span class="rank">CCF A</span></div>
             <div>
               <h3>Text Backdoor Detection Using An Interpretable RNN Abstract Model</h3>
-              <p><strong>Ming Fan</strong>, Ziliang Si, Xiaofei Xie, Yang Liu, Ting Liu</p>
+              <p><strong>Ming Fan</strong>*, Ziliang Si, Xiaofei Xie, Yang Liu, Ting Liu</p>
               <p class="citation"><cite>IEEE Transactions on Information Forensics and Security</cite> · vol. 16 · <span class="pages">pp. 4117–4132</span> · <span class="doi">DOI 10.1109/TIFS.2021.3103064</span></p>
             </div>
           </li>
@@ -480,7 +501,7 @@
             <div class="venue">IEEE TIFS <time>2021</time> <span class="rank">CCF A</span></div>
             <div>
               <h3>Can We Trust Your Explanations? Sanity Checks for Interpreters in Android Malware Analysis</h3>
-              <p><strong>Ming Fan</strong>, Wenying Wei, Xiaofei Xie, Yang Liu, Xiaohong Guan, Ting Liu</p>
+              <p><strong>Ming Fan</strong>*, Wenying Wei, Xiaofei Xie, Yang Liu, Xiaohong Guan, Ting Liu</p>
               <p class="citation"><cite>IEEE Transactions on Information Forensics and Security</cite> · vol. 16 · <span class="pages">pp. 838–853</span> · <span class="doi">DOI 10.1109/TIFS.2020.3021924</span></p>
             </div>
           </li>
@@ -509,7 +530,7 @@
             </div>
           </li>
           <li data-area="software" lang="en">
-            <div class="venue">SANER-ERA <time>2020</time> <span class="rank" data-en="CCF B (main conference)">主会 CCF B</span></div>
+            <div class="venue">SANER-ERA <time>2020</time> <span class="rank" data-ccf="main" data-en="CCF B (main conference)">主会 CCF B</span></div>
             <div>
               <h3>Revisiting the Challenges and Opportunities in Software Plagiarism Detection</h3>
               <p>Xi Xu, <strong>Ming Fan</strong>, Ang Jia, Yin Wang, Zheng Yan, Qinghua Zheng, Ting Liu</p>
@@ -517,7 +538,7 @@
             </div>
           </li>
           <li data-area="software" lang="en">
-            <div class="venue">ICSE-SEIP <time>2020</time> <span class="rank" data-en="CCF A (main conference)">主会 CCF A</span></div>
+            <div class="venue">ICSE-SEIP <time>2020</time> <span class="rank" data-ccf="main" data-en="CCF A (main conference)">主会 CCF A</span></div>
             <div>
               <h3>Automated Bug Reproduction from User Reviews for Android Applications</h3>
               <p>Shuyue Li, Jiaqi Guo, <strong>Ming Fan</strong>, Jian-Guang Lou, Qinghua Zheng, Ting Liu</p>
@@ -591,7 +612,7 @@
             </div>
           </li>
           <li data-area="software" lang="en">
-            <div class="venue">SEKE <time>2014</time> <span class="rank" data-en="CCF C (main conference)">主会 CCF C</span></div>
+            <div class="venue">SEKE <time>2014</time> <span class="rank" data-ccf="main" data-en="CCF C (main conference)">主会 CCF C</span></div>
             <div>
               <h3>DBPD: A Dynamic Birthmark-based Software Plagiarism Detection Tool</h3>
               <p>Zhenzhou Tian, Qinghua Zheng, <strong>Ming Fan</strong>, Eryue Zhuang, Haijun Wang, Ting Liu</p>

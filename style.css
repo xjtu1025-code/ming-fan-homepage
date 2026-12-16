@@ -1,6 +1,7 @@
 @font-face {
-  font-family: "Ma Shan Zheng";
-  src: url("./assets/name.woff2") format("woff2");
+  font-family: "Noto Serif SC";
+  src: url("./assets/name.woff2?v=2") format("woff2");
+  font-weight: 600;
   font-display: swap;
   unicode-range: U+8303, U+94ED;
 }
@@ -75,8 +76,8 @@ nav a[aria-current]::after { transform: scaleX(1) }
 .intro { padding: 56px 0 60px; width: fit-content }
 .hero h1 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 24px; color: #211f1d; margin: 0 0 18px }
 .hero h1 [lang=zh-CN] {
-  font: 400 clamp(76px,6.8vw,104px)/1.04 "Ma Shan Zheng", "STKaiti", "KaiTi", var(--serif);
-  letter-spacing: .035em; margin-left: -.06em;
+  font: 600 clamp(70px,6.1vw,94px)/1.1 "Noto Serif SC", "Songti SC", "Source Han Serif SC", serif;
+  letter-spacing: .055em; margin-left: -.03em;
 }
 .hero h1 [lang=en] { font: 400 clamp(36px,3.05vw,48px)/1.2 var(--serif); letter-spacing: -.025em; color: #423c36 }
 .role { display: flex; flex-wrap: wrap; gap: 0 12px; color: var(--red); font-size: clamp(17px,1.35vw,20px); font-weight: 500; letter-spacing: .03em }
@@ -176,6 +177,20 @@ html[lang=en] .bio p { line-height: 1.74 }
 .catalog-tools,.list-foot,.paper-summary,.search-controls,.keyword { display: flex; align-items: center }
 .catalog-tools,.list-foot,.paper-summary { justify-content: space-between; gap: 14px; flex-wrap: wrap }
 .catalog-tools { margin: 28px 0 18px }
+.paper-facets {
+  flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px;
+  padding: 12px 0; border-block: 1px solid var(--rule); font-size: 14px;
+}
+.facet { display: flex; gap: 12px; align-items: baseline }
+.facet > span { color: var(--muted); flex: none; min-width: 4.2em }
+.choices { display: flex; align-items: center; flex-wrap: wrap; gap: 6px }
+.choices label {
+  display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; min-height: 34px;
+  cursor: pointer; color: #49443f; background: #fff; border: 1px solid var(--rule); border-radius: 5px;
+}
+.choices input { margin: 0; width: 14px; height: 14px; cursor: pointer; accent-color: var(--red) }
+.choices label:hover { border-color: #c9afa4 }
+.choices label:has(:checked) { color: var(--dark-red); background: #fbefea; border-color: #dab3a5 }
 .list-foot { padding-top: 22px; border-top: 1px solid var(--rule); font-size: 14px; color: var(--muted) }
 .projects li {
   display: grid; grid-template-columns: 164px 1fr; align-items: baseline; gap: 25px;
@@ -325,6 +340,7 @@ html[lang=en] .topic p { text-align: left; line-height: 1.7 }
 @media (max-width: 1040px) {
   .profile-grid { grid-template-columns: 1.3fr 1fr; gap: 30px }
   .bio p { font-size: 15px; line-height: 1.9 }
+  .paper-facets { flex-direction: column; align-items: stretch }
   .catalog-tools .filters button { padding-inline: 12px }
   .search-controls { flex: 1 1 340px }
   .keyword { flex: 1 }
@@ -388,6 +404,9 @@ html[lang=en] .topic p { text-align: left; line-height: 1.7 }
   .timeline { padding-left: 21px }
   .timeline li::before { left: -26px }
   .catalog-tools { margin: 18px 0 14px; gap: 12px }
+  .paper-facets { font-size: 13px; padding: 10px 0 }
+  .facet { gap: 8px }
+  .choices label { padding-inline: 8px; min-height: 36px }
   .filters { gap: 4px }
   .catalog-tools .filters button { padding-inline: 9px }
   .project-group + .project-group { margin-top: 36px }
@@ -438,6 +457,10 @@ html[lang=en] .topic p { text-align: left; line-height: 1.7 }
   footer .cv { margin-left: 0 }
 }
 @media (max-width: 525px) {
+  .facet { display: block }
+  .facet > span { display: block; margin-bottom: 5px }
+  .choices { gap: 5px }
+  .choices label { gap: 5px; padding-inline: 7px }
   .keyword { padding-inline: 8px; gap: 6px }
   .keyword,#paper-year { font-size: 13px }
   #paper-year { padding-inline: 4px }
