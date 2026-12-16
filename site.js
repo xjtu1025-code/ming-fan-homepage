@@ -77,6 +77,21 @@
   matchMedia('(max-width: 760px)').addEventListener('change', () => toggleMenu(false));
   window.addEventListener('pageshow', () => toggleMenu(false));
 
+  function initHonors() {
+    const toggle = document.querySelector('#toggle-honors');
+    const list = document.querySelector('#honors-list');
+    const extras = [...list.querySelectorAll('li:not([data-featured]), .award-year')]
+      .filter(el => !el.querySelector('[data-featured]'));
+    function showAll(expanded) {
+      toggle.setAttribute('aria-expanded', String(expanded));
+      list.classList.toggle('compact', !expanded);
+      extras.forEach(el => { el.hidden = !expanded; });
+    }
+    showAll(false);
+    toggle.hidden = false;
+    toggle.addEventListener('click', () => showAll(toggle.getAttribute('aria-expanded') !== 'true'));
+  }
+
   function filterList(items, include, counter, noun, unit) {
     let count = 0;
     for (const item of items) {
@@ -143,6 +158,7 @@
     window.addEventListener('pageshow', render);
     render();
   }
+  if (page === 'index') initHonors();
   if (page === 'publications') initPublications();
 
   const notice = document.querySelector('#notice');

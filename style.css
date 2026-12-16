@@ -138,8 +138,12 @@ html[lang=en] .bio p { line-height: 1.74 }
 .topic:hover .drawing { transform: translateY(-3px) }
 
 /* Honors by year */
-#honors { padding-block: clamp(36px, 3.5vw, 54px) }
+#honors { border-top: 1px solid var(--rule); padding-block: clamp(36px, 3.5vw, 54px) }
+#toggle-honors[aria-expanded=false] .show-less,
+#toggle-honors[aria-expanded=true] .show-all { display: none }
+#toggle-honors[aria-expanded=true] svg { transform: rotate(180deg) }
 .honors { margin-top: 24px; display: grid; grid-template-columns: 1fr 1fr; column-gap: clamp(38px, 5vw, 78px) }
+.honors.compact { display: block }
 .award-year {
   display: grid; grid-template-columns: 52px 1fr; align-items: baseline; gap: 18px;
   border-top: 1px solid var(--rule); padding: 13px 0;
@@ -147,10 +151,16 @@ html[lang=en] .bio p { line-height: 1.74 }
 .award-year h3 { color: var(--red); font: 20px/1.4 var(--serif); font-variant-numeric: tabular-nums }
 .award-year li { font-size: 15px; text-wrap: pretty }
 .award-year li + li { margin-top: 6px }
+@media (min-width: 741px) {
+  .compact .award-year { grid-template-columns: 125px 1fr; gap: 24px }
+  .compact .award-year li { font-size: 16px }
+}
 
 /* Research projects and publications */
 [data-page=index] #projects { background: #fbfaf8; border-block: 1px solid #f0ece6 }
-.detail #projects .section-bar { margin-bottom: 24px }
+.project-group .subhead { display: flex; gap: 14px; align-items: baseline }
+.project-group .result-count { color: var(--red); font: 500 14px/1.4 var(--sans); white-space: nowrap }
+.project-group + .project-group { margin-top: 52px }
 #project-count { white-space: nowrap }
 .catalog-tools,.list-foot,.paper-summary,.search-controls,.keyword { display: flex; align-items: center }
 .catalog-tools,.list-foot,.paper-summary { justify-content: space-between; gap: 14px; flex-wrap: wrap }
@@ -181,7 +191,7 @@ html[lang=zh-CN] .translation { display: none }
 .more { font-size: 15px; color: var(--red); white-space: nowrap; font-weight: 500; min-height: 40px }
 .more:hover { color: var(--dark-red); text-decoration: underline; text-underline-offset: 4px }
 .filters { display: flex; gap: 6px; flex-wrap: wrap }
-.filters button { border-radius: 5px; padding: 6px 17px; font-size: 14.5px; color: #5d5751 }
+.filters button { border-radius: 5px; padding: 7px 13px; font-size: 14.5px; color: #5d5751; text-wrap: balance }
 .filters button:hover { color: var(--red) }
 .filters button[aria-pressed=true] { color: var(--red); background: #f5e7e1; font-weight: 600 }
 .papers li {
@@ -347,6 +357,7 @@ html[lang=en] .topic p { text-align: left; line-height: 1.7 }
   .catalog-tools { margin: 18px 0 14px; gap: 12px }
   .filters { gap: 4px }
   .catalog-tools .filters button { padding-inline: 9px }
+  .project-group + .project-group { margin-top: 36px }
   .projects li { grid-template-columns: 1fr; gap: 4px; padding-block: 17px }
   .projects .period { font-size: 15px }
   .projects h3 { font-size: 16px }
@@ -380,26 +391,26 @@ html[lang=en] .topic p { text-align: left; line-height: 1.7 }
   footer .wrap { gap: 16px; font-size: 13px; flex-wrap: wrap }
 }
 @media (max-width: 600px) {
+  .catalog-tools .filters { width: 100%; display: grid; grid-template-columns: repeat(6,minmax(0,1fr)) }
+  .catalog-tools .filters button { grid-column: span 2; padding: 9px 3px; font-size: clamp(12px,3.5vw,14px); line-height: 1.45 }
+  .catalog-tools .filters button:nth-child(-n+2) { grid-column: span 3 }
+  html[lang=en] .catalog-tools .filters button { font-size: clamp(12px,3.35vw,14px); padding-inline: 2px }
   #patents .page-title small { display: none }
   html[lang=en] #patents .page-title { font-size: 22px; text-wrap: balance }
   footer .wrap > span { flex-basis: 100% }
   footer .cv { margin-left: 0 }
 }
 @media (max-width: 525px) {
-  .catalog-tools .filters { gap: 2px; justify-content: space-between }
-  #publications .filters { width: 100% }
-  #publications .filters button { font-size: clamp(12px,3.45vw,14px); padding: 8px 5px }
   .keyword { padding-inline: 8px; gap: 6px }
   .keyword,#paper-year { font-size: 13px }
   #paper-year { padding-inline: 4px }
   .search-controls { gap: 7px; min-width: 0 }
   .section-bar :is(h2,.page-title) small { display: none }
   .landscape { margin-top: 0; width: 112%; max-width: none; margin-left: -12% }
-  html[lang=en] .filters button { padding: 6px 8px; font-size: 13px }
   html[lang=en] :is(h2,.page-title) { font-size: 22px }
 }
 @media (max-width: 374px) {
-  #publications .filters button { padding-inline: 4px }
+  #toggle-honors { gap: 2px; font-size: 13px }
   .period { font-size: 14px }
   .profiles { gap: 14px }
   .profiles .button { padding-inline: 12px }
@@ -408,7 +419,6 @@ html[lang=en] .topic p { text-align: left; line-height: 1.7 }
   html[lang=en] .profiles .button { padding-inline: 10px }
   .role, html[lang=en] .role { font-size: 14px; letter-spacing: 0 }
   .affiliation { font-size: 14px; letter-spacing: 0 }
-  .filters button { font-size: 13px; padding: 6px }
   .topic { gap: 12px }
   .drawing { width: 36px; height: 36px }
   .contact-content .email-line { font-size: 18px }
