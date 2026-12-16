@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>范铭 Ming Fan | 西安交通大学网络空间安全学院</title>
+  <title data-en="Ming Fan | Xi’an Jiaotong University">范铭 Ming Fan | 西安交通大学网络空间安全学院</title>
   <meta name="description" content="范铭，西安交通大学网络空间安全学院副教授。研究方向包括移动应用与隐私保护、人工智能安全、程序分析与软件安全。">
   <meta name="theme-color" content="#fcf9f4">
   <link rel="icon" type="image/svg+xml" href="./assets/seal.svg">
   <link rel="preload" as="font" href="./assets/name.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./style.css?v=2">
-  <script defer src="./site.js?v=2"></script>
+  <link rel="stylesheet" href="./style.css?v=3">
+  <script defer src="./site.js?v=3"></script>
 </head>
-<body>
-  <a class="skip" href="#home" data-en="Skip to content">跳到正文</a>
+<body data-page="index">
+  <a class="skip" href="#main" data-en="Skip to content">跳到正文</a>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
     <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V3M4 11l8-8 8 8"/></symbol>
@@ -32,18 +32,14 @@
 
   <header class="masthead">
     <div class="wrap bar">
-      <a class="brand" href="#home">
+      <a class="brand" href="./index.html" aria-label="范铭 · 返回首页" data-label="Ming Fan · Home">
         <img src="./assets/seal.svg" width="40" height="40" alt="">
         <span lang="en">Ming Fan</span>
       </a>
       <nav id="nav" aria-label="主导航" data-label="Main navigation">
-        <a href="#home" aria-current="location" data-en="Home">首页</a>
-        <a href="#about" data-en="Profile">个人简介</a>
-        <a href="#research" data-en="Research">研究方向</a>
-        <a href="#projects" data-en="Projects">科研项目</a>
-        <a href="#publications" data-en="Publications">学术论文</a>
-        <a href="#honors" data-en="Honors">荣誉奖励</a>
-        <a href="#contact" data-en="Contact">联系方式</a>
+        <a href="./projects.html" data-en="Projects">科研项目</a>
+        <a href="./publications.html" data-en="Publications">学术论文</a>
+        <a href="./patents.html" data-en="Patents &amp; Software">专利软著</a>
       </nav>
       <div class="tools">
         <button id="language" hidden aria-label="Switch to English" data-label="切换为中文">
@@ -56,8 +52,7 @@
     </div>
   </header>
 
-  <main>
-    <!-- 个人信息。中文写在标签内，英文写在 data-en 中。 -->
+  <main id="main">
     <section id="home" class="hero" aria-labelledby="name">
       <img class="landscape" src="./assets/xian.jpg" width="1774" height="887" alt="" fetchpriority="high">
       <div class="wrap">
@@ -94,287 +89,62 @@
       </div>
     </section>
 
-    <section id="about" class="wrap block profile-grid" aria-labelledby="about-heading">
-      <div class="bio">
-        <h2 id="about-heading"><span data-en="Biography">个人简介</span><small lang="en">Biography</small></h2>
-        <p data-en="I am an associate professor at the School of Cyber Security, Xi’an Jiaotong University, where I supervise doctoral and master’s students. I work in the Ministry of Education Key Laboratory for Intelligent Networks and Network Security, led by Academician Xiaohong Guan and Professor Qinghua Zheng. I earned doctoral degrees from Xi’an Jiaotong University and The Hong Kong Polytechnic University.">我是范铭，西安交通大学网络空间安全学院副教授、博士生导师、硕士生导师，获西安交通大学和香港理工大学双博士学位。我在管晓宏院士、郑庆华教授带领的智能网络与网络安全教育部重点实验室开展研究。</p>
-        <p data-en="I study mobile software security and privacy compliance, as well as the use of large language models in software security. My research has received support from the National Natural Science Foundation of China, the CCF–Tencent Rhino-Bird program and the CCF–Ant privacy computing fund.">我研究移动软件安全、隐私合规，以及大语言模型在软件安全中的应用。我先后承担了国家自然科学基金、CCF–腾讯犀牛鸟和 CCF–蚂蚁隐私计算专项基金等项目。</p>
-        <p data-en="My work has appeared at ICSE, ASE, ISSTA and ACL, and in IEEE TSE and TIFS. I review for TSE, TDSC, TR, TIFS, TOSEM and SCIENTIA SINICA Informationis. My work has received paper awards at ASE, QRS, NASAC and ISSRE. I also received a First Prize in Natural Sciences from China’s Ministry of Education.">我在 ICSE、ASE、ISSTA、ACL 等会议和 IEEE TSE、TIFS 等期刊发表论文，并为 TSE、TDSC、TR、TIFS、TOSEM 和《中国科学：信息科学》审稿。曾获 ASE、QRS、NASAC、ISSRE 论文奖及教育部自然科学一等奖。</p>
+    <section id="honors" class="wrap block" aria-labelledby="honors-heading">
+      <div class="section-bar">
+        <h2 id="honors-heading"><span data-en="Selected Honors">荣誉奖励</span><small lang="en">Selected Honors</small></h2>
+        <a class="more" href="https://faculty.xjtu.edu.cn/mingfan/zh_CN/zdylm/995670/list/index.htm" target="_blank" rel="noopener noreferrer">
+          <span data-en="More honors">更多荣誉</span><svg aria-hidden="true"><use href="#external"/></svg>
+        </a>
       </div>
-      <div id="education" role="region" aria-labelledby="education-heading">
-        <h2 id="education-heading"><span data-en="Education">教育经历</span><small lang="en">Education</small></h2>
-        <ol class="degrees">
-          <li>
-            <div class="period">2016.12 – 2019.06</div>
-            <h3 data-en="The Hong Kong Polytechnic University">香港理工大学</h3>
-            <p data-en="Department of Computing · PhD">计算机系 · 博士</p>
-            <p data-en="Supervised by Xiapu Luo">导师　罗夏朴</p>
-          </li>
-          <li>
-            <div class="period">2013.09 – 2019.01</div>
-            <h3 data-en="Xi’an Jiaotong University">西安交通大学</h3>
-            <p data-en="School of Computer Science and Technology · PhD in Engineering">电信学部计算机学院 · 工学博士</p>
-            <p data-en="Supervised by Jun Liu and Ting Liu">导师　刘均、刘烃</p>
-          </li>
-          <li>
-            <div class="period">2009.09 – 2013.06</div>
-            <h3 data-en="Xi’an Jiaotong University">西安交通大学</h3>
-            <p data-en="School of Computer Science and Technology · Bachelor of Engineering">电信学部计算机学院 · 工学学士</p>
-          </li>
-        </ol>
-      </div>
+      <ul class="honors">
+        <li><time>2026</time><a href="https://conf.researchr.org/details/icse-2026/icse-2026-research-track/112/WhisperCatcher-Demystifying-Unauthorized-and-Encrypted-Private-Data-Transmission-in-" target="_blank" rel="noopener noreferrer">
+          <span data-en="ICSE Distinguished Paper Award for WhisperCatcher">ICSE 杰出论文奖 · WhisperCatcher</span><svg aria-hidden="true"><use href="#external"/></svg>
+        </a></li>
+        <li><time>2024</time><a href="https://conf.researchr.org/info/ase-2024/awards" target="_blank" rel="noopener noreferrer">
+          <span data-en="ASE Distinguished Paper Award for MiniChecker">ASE 杰出论文奖 · MiniChecker</span><svg aria-hidden="true"><use href="#external"/></svg>
+        </a></li>
+        <li><time>2023</time><span data-en="Best Paper Award, ACM CCS Workshop on Secure and Trustworthy Superapps (SaTS)">ACM CCS 研讨会 SaTS 最佳论文奖</span></li>
+        <li><time>2022</time><span data-en="First Prize in Natural Sciences, Ministry of Education of China (third contributor)">教育部自然科学一等奖（排名第三）</span></li>
+        <li><time>2021</time><span data-en="QRS Best Paper Award">QRS 最佳论文奖</span></li>
+      </ul>
     </section>
 
-    <!-- 每个方向直接跳到对应的论文列表。 -->
-    <section id="research" class="wrap block" aria-labelledby="research-heading">
-      <h2 id="research-heading"><span data-en="Research Interests">研究方向</span><small lang="en">Research Interests</small></h2>
-      <div class="topics">
-        <a class="topic" href="#publications" data-topic="mobile">
-          <svg class="drawing" aria-hidden="true" viewBox="0 0 56 56">
-            <path d="M34 23V9q0-4-4-4H12Q8 5 8 9v36q0 4 4 4h15M17 10h8M19 44h4"/>
-            <path class="tint" d="M38 22q6 4 13 5v7q0 11-13 17-13-6-13-17v-7q7-1 13-5Z"/>
-            <path d="m32.5 36 4 4 7.5-8"/>
-          </svg>
-          <div>
-            <h3 data-en="Mobile Privacy">移动应用与隐私保护</h3>
-            <p data-en="I study how apps and mini-programs request permissions and whether they collect or share personal data without consent.">分析移动应用与小程序的权限使用，识别未经用户同意的数据收集与传输行为。</p>
-          </div>
-        </a>
-        <a class="topic" href="#publications" data-topic="ai">
-          <svg class="drawing" aria-hidden="true" viewBox="0 0 56 56">
-            <path d="M28 10v36M26 11C24 2 13 5 13 14 5 14 4 25 8 28 2 33 7 43 14 42c0 10 12 11 14 4 2 7 14 6 14-4 7 1 12-9 6-14 4-3 3-14-5-14 0-9-11-12-15-3Z"/>
-            <path d="M13 14q0 7 6 7m-5 21q0-8 6-8m23-20q0 7-6 7m5 21q0-8-6-8M8 28h6m28 0h6"/>
-            <g class="tint"><circle cx="20" cy="21" r="2.3"/><circle cx="20" cy="34" r="2.3"/><circle cx="36" cy="21" r="2.3"/><circle cx="36" cy="34" r="2.3"/></g>
-          </svg>
-          <div>
-            <h3 data-en="AI Security">人工智能安全</h3>
-            <p data-en="I study inputs that trigger unexpected behavior in language models, and test the reliability of malware classifiers.">识别触发语言模型异常行为的输入，评估恶意软件检测模型的鲁棒性。</p>
-          </div>
-        </a>
-        <a class="topic" href="#publications" data-topic="software">
-          <svg class="drawing" aria-hidden="true" viewBox="0 0 56 56">
-            <rect x="4" y="8" width="48" height="40" rx="4"/>
-            <path d="M4 18h48M10 13h1m4 0h1m4 0h1M19 27l-7 6 7 6m18-12 7 6-7 6m-6-15-6 18"/>
-          </svg>
-          <div>
-            <h3 data-en="Software Security">程序分析与软件安全</h3>
-            <p data-en="I compare source code with compiled programs to trace code reuse and determine whether a security fix is present.">对比源代码与二进制程序，追踪代码复用，判断软件是否包含安全补丁。</p>
-          </div>
-        </a>
-      </div>
-    </section>
-
-    <section id="projects" class="block" aria-labelledby="projects-heading">
+    <section id="projects" class="block selected" aria-labelledby="projects-heading">
       <div class="wrap">
         <div class="section-bar">
-          <h2 id="projects-heading"><span data-en="Research Projects">科研项目</span><small lang="en">Research Projects</small></h2>
-          <a class="more" href="https://faculty.xjtu.edu.cn/mingfan/zh_CN/zhym/995655/list/index.htm" target="_blank" rel="noopener noreferrer">
-            <span data-en="XJTU">校方项目页</span><svg aria-hidden="true"><use href="#external"/></svg>
-          </a>
-        </div>
-        <div class="catalog-tools" hidden>
-          <div class="filters" role="group" aria-label="按项目角色筛选" data-label="Filter projects by role">
-            <button data-role="all" aria-pressed="true" data-en="All">全部</button>
-            <button data-role="lead" aria-pressed="false" data-en="Led">主持</button>
-            <button data-role="member" aria-pressed="false" data-en="Collaborated">参与</button>
-            <button data-role="other" aria-pressed="false" data-en="Other">其他</button>
-          </div>
-          <div class="totals">
-            <span id="project-count" class="result-count" role="status"></span>
-            <button class="expand" hidden aria-controls="project-list" aria-expanded="false"></button>
-          </div>
+          <h2 id="projects-heading"><span data-en="Selected Projects">代表性项目</span><small lang="en">Selected Projects</small></h2>
+          <a class="more" href="./projects.html"><span data-en="All projects">全部项目</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
         </div>
         <ol class="projects" id="project-list">
           <li data-group="lead">
-            <div class="period">2025.05 – 2026.02</div>
-            <div><h3 data-en="Knowledge-Based Methods for Eliciting and Adapting Large Model Capabilities">基于知识认知的大模型能力激发和适配方法研究项目</h3><p><span data-en="Huawei · Principal investigator">华为有限责任公司 · 负责人</span></p></div>
-          </li>
-          <li data-group="lead">
-            <div class="period">2025.01 – 2025.07</div>
-            <div><h3 data-en="AI-Generated Privacy Notices for HarmonyOS">鸿蒙隐私声明AI自动生成技术</h3><p><span data-en="CCF–Huawei Huyanglin Fund for HarmonyOS · Principal investigator">CCF-华为胡杨林鸿蒙专项 · 负责人</span></p></div>
-          </li>
-          <li data-group="lead">
-            <div class="period">2024.09 – 2025.12</div>
-            <div><h3 data-en="Core Technologies for an Intelligent Protection Engine Using Large Models">基于大模型下的智能防护引擎关键技术研发项目</h3><p><span data-en="China Unicom Western Innovation Research Institute · Principal investigator">联通西部创新研究院 · 负责人</span></p></div>
-          </li>
-          <li data-group="lead">
-            <div class="period">2024 – 2025</div>
-            <div><h3 data-en="Algorithms for Minimizing App Permissions and Extracting Interpretable Risk Features">应用权限最小化分析与可解释风险特征抽取算法研究项目</h3><p><span data-en="Petal Cloud Technology (Huawei) · Principal investigator">花瓣云科技有限公司（华为） · 负责人</span></p></div>
-          </li>
-          <li data-group="lead">
             <div class="period">2023 – 2026</div>
             <div><h3 data-en="Detecting Unauthorized Disclosure of Personal Data in Mini-Programs">小程序中用户隐私数据的违规泄露行为检测方法</h3><p><span data-en="NSFC General Program · Principal investigator">国家自然科学基金面上项目 · 负责人</span> <span class="grant">62272377</span></p></div>
-          </li>
-          <li data-group="member">
-            <div class="period">2023 – 2027</div>
-            <div><h3 data-en="Specifying Privacy Requirements and Verifying Compliance in Mobile Apps">面向移动应用隐私保护的需求规约与合规验证</h3><p><span data-en="NSFC Key Program · Team member">国家自然科学基金重点项目 · 参与成员</span> <span class="grant">62232014</span></p></div>
-          </li>
-          <li data-group="lead">
-            <div class="period">2023.02 – 2023.12</div>
-            <div><h3 data-en="Assessing and Improving the Quality of AI Models and Data">面向AI的模型、数据质量评估及优化技术合作项目</h3><p><span data-en="Huawei · Principal investigator">华为 · 负责人</span></p></div>
           </li>
           <li data-group="lead">
             <div class="period">2022.11 – 2025.10</div>
             <div><h3 data-en="A Blockchain Demonstration for Trusted Carbon Trading and Carbon Neutrality Management">基于区块链的可信碳交易与碳中和管理示范应用</h3><p><span data-en="National Key R&amp;D Program of China · Subproject lead">国家重点研发计划 · 子课题负责人</span> <span class="grant">2022YFB2703500</span></p></div>
           </li>
           <li data-group="lead">
-            <div class="period">2022.08 – 2024.07</div>
-            <div><h3 data-en="Edge–Cloud Intelligence for Industrial Internet Platforms">工业互联网平台边云智能系统项目</h3><p><span data-en="Ministry of Industry and Information Technology · XJTU lead in the consortium">工业和信息化部 · 联合体西安交通大学负责人</span></p></div>
-          </li>
-          <li data-group="lead">
-            <div class="period">2022 – 2023</div>
-            <div><h3 data-en="Analyzing Personal Data Compliance in Mini-Programs">小程序中用户隐私数据合规分析</h3><p><span data-en="2022 CCF–Ant Research Fund for Privacy Computing · Principal investigator">2022 年 CCF-蚂蚁隐私计算专项科研基金 · 负责人</span></p></div>
-          </li>
-          <li data-group="lead">
-            <div class="period">2022 – 2023</div>
-            <div><h3 data-en="Research on Source***">源代***研究</h3><p><span data-en="CNCERT/CC · Deputy team lead">国家计算机网络与信息安全管理中心 · 副组长</span> <span class="grant">JM-202208004</span></p></div>
-          </li>
-          <li data-group="lead">
-            <div class="period">2021.01 – 2022.12</div>
-            <div><h3 data-en="China Postdoctoral Science Foundation General Grant, 67th Round">中国博士后第67批面上资助</h3><p><span data-en="National Postdoctoral Management Office · Principal investigator">全国博管办 · 负责人</span> <span class="grant">2020M673439</span></p></div>
-          </li>
-          <li data-group="lead">
-            <div class="period">2021.10 – 2022.12</div>
-            <div><h3 data-en="Binary-to-Source Code Similarity Analysis with Function Inlining">内联场景下的二进制到源代码相似性分析</h3><p><span data-en="2021 CCF–Tencent Rhino-Bird Fund · Principal investigator">2021 年 CCF-腾讯犀牛鸟基金 · 负责人</span> <span class="grant">20211043</span></p></div>
-          </li>
-          <li data-group="lead">
-            <div class="period">2021 – 2022</div>
-            <div><h3 data-en="Privacy Protection for Mini-Programs">小程序隐私保护项目</h3><p><span data-en="Tencent Big Data Security Lab · Principal investigator">腾讯大数据安全实验室 · 负责人</span> <span class="grant">20210824 / 20220428</span></p></div>
-          </li>
-          <li data-group="member">
-            <div class="period">2021 – 2022</div>
-            <div><h3 data-en="ENRE, an Extensible Open-Source Framework for Extracting Code Dependencies">ENRE：可扩展代码依赖抽取开源框架</h3><p><span data-en="CCF–Huawei System Software Program · Team member">CCF-华为系统软件专项 · 参与成员</span> <span class="grant">20211036</span></p></div>
-          </li>
-          <li data-group="other">
-            <div class="period">2021.06 – 2022.06</div>
-            <div><h3 data-en="Security and Compliance Analysis of Mobile Software">移动软件安全性与合规性分析</h3><p><span data-en="Nanjing Sitanming · Industry project">南京思探明 · 横向项目</span></p></div>
-          </li>
-          <li data-group="other">
-            <div class="period">2021.01 – 2022.12</div>
-            <div><h3 data-en="Just-in-Time Defect Detection for Mobile Apps Using Big Data">大数据驱动的移动应用即时缺陷检测方法研究</h3><p><span data-en="Chongqing University · Research grant">重庆大学 · 纵向项目</span> <span class="grant">CPSDSC202004</span></p></div>
-          </li>
-          <li data-group="lead">
             <div class="period">2020.01 – 2022.12</div>
             <div><h3 data-en="Feature Construction and Family Identification for Android Malware Using Multi-Source Behavioral Representations">基于多源软件行为表征的Android恶意软件特征构建与家族识别方法</h3><p><span data-en="NSFC Young Scientists Fund · Principal investigator">国家自然科学基金青年项目 · 负责人</span> <span class="grant">61902306</span></p></div>
           </li>
-          <li data-group="lead">
-            <div class="period">2020.01 – 2021.12</div>
-            <div><h3 data-en="China Postdoctoral Science Foundation Special Grant Before Appointment, First Round">中国博士后第1批站前特别资助</h3><p><span data-en="National Postdoctoral Management Office · Principal investigator">全国博管办 · 负责人</span> <span class="grant">2019TQ0251</span></p></div>
-          </li>
-          <li data-group="other">
-            <div class="period">2020.10 – 2022.10</div>
-            <div><h3 data-en="2020 Xi’an Young Talent Support Program">2020年西安市科协青年人才托举计划</h3><p><span data-en="Xi’an Association for Science and Technology · Research grant">西安市科学技术协会 · 纵向项目</span> <span class="grant">095920201303</span></p></div>
-          </li>
-          <li data-group="other">
-            <div class="period" data-en="Started 2020.01">2020.01 起</div>
-            <div><h3 data-en="Xi’an Jiaotong University Exploratory Research Fund">西安交通大学基本科研业务费自由探索类</h3><p><span data-en="Xi’an Jiaotong University">西安交通大学</span> <span class="grant">xzy012020009</span></p></div>
-          </li>
-          <li data-group="other">
-            <div class="period">2020.01 – 2023.12</div>
-            <div><h3 data-en="Intelligent Software Testing">智能软件测试</h3><p><span data-en="Contract research">横向项目</span></p></div>
-          </li>
-          <li data-group="other">
-            <div class="period">2019.04 – 2021.12</div>
-            <div><h3 data-en="Xi’an Jiaotong University Research Start-Up Grant">西安交通大学科研启动经费</h3><p><span data-en="Xi’an Jiaotong University">西安交通大学</span> <span class="grant">5107/1191319101</span></p></div>
-          </li>
         </ol>
-        <div class="list-foot">
-          <a class="project-source" href="https://faculty.xjtu.edu.cn/mingfan/zh_CN/kyxm/292918/list/index.htm" target="_blank" rel="noopener noreferrer">
-            <span data-en="Additional XJTU records">校方补充项目记录</span><svg aria-hidden="true"><use href="#external"/></svg>
-          </a>
-          <button class="expand" hidden aria-controls="project-list" aria-expanded="false"></button>
-        </div>
       </div>
     </section>
 
-    <section id="publications" class="block" aria-labelledby="publications-heading">
+    <section id="publications" class="block selected" aria-labelledby="publications-heading">
       <div class="wrap">
         <div class="section-bar">
-          <h2 id="publications-heading"><span data-en="Publications">学术论文</span><small lang="en">Publications</small></h2>
-          <a class="more" href="https://faculty.xjtu.edu.cn/mingfan/zh_CN/zhym/995659/list/index.htm" target="_blank" rel="noopener noreferrer">
-            <span data-en="XJTU">校方论文页</span><svg aria-hidden="true"><use href="#external"/></svg>
-          </a>
-        </div>
-        <div class="catalog-tools" hidden>
-          <div class="filters" role="group" aria-label="筛选论文" data-label="Filter publications">
-            <button data-filter="all" aria-pressed="true" data-en="All">全部</button>
-            <button data-filter="selected" aria-pressed="false" data-en="Selected">代表论文</button>
-            <button data-filter="mobile" aria-pressed="false" data-en="Mobile">移动安全</button>
-            <button data-filter="ai" aria-pressed="false" data-en="AI">人工智能</button>
-            <button data-filter="software" aria-pressed="false" data-en="Software">软件安全</button>
-          </div>
-          <div class="search-controls">
-            <label class="keyword">
-              <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></svg>
-              <input type="search" id="paper-query" aria-label="搜索论文" data-label="Search publications" placeholder="题名、作者、会议或期刊" autocomplete="off">
-            </label>
-            <select id="paper-year" aria-label="发表年份" data-label="Publication year"><option value="" data-en="All years">全部年份</option></select>
-          </div>
-        </div>
-        <div class="paper-summary" hidden>
-          <div class="totals">
-            <span id="count" class="result-count" role="status"></span>
-            <button class="expand" hidden aria-controls="paper-list" aria-expanded="false"></button>
-          </div>
-          <button id="clear-papers" data-en="Reset" hidden>重置筛选</button>
+          <h2 id="publications-heading"><span data-en="Selected Publications">代表性论文</span><small lang="en">Selected Publications</small></h2>
+          <a class="more" href="./publications.html"><span data-en="All publications">全部论文</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
         </div>
         <ol class="papers" id="paper-list">
-          <li data-area="ai" lang="en">
-            <a href="https://doi.org/10.1145/3859378" target="_blank" rel="noopener noreferrer">
-              <div class="venue">ACM TOSEM <time>2026</time></div>
-              <div>
-                <h3>Exposure-Centric Robustness Analysis of Automated Driving Systems in Adversarial Multi-Agent Environments</h3>
-                <p>Songyang Yan, Bin Qi, Xiaodong Zhang, Shan Zhu, Lei Wang, Lihui Tang, Jie Zhang, Qi Zhang, Kexin Wen, <strong>Ming Fan</strong>, Zijiang Yang</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
           <li data-area="software" data-selected lang="en">
             <a href="https://doi.org/10.1145/3803807" target="_blank" rel="noopener noreferrer">
               <div class="venue">ACM TOSEM <time>2026</time></div>
               <div>
                 <h3>Towards an Oracle for Binary Decomposition Under Compilation Variance</h3>
                 <p>Ang Jia, He Jiang, Zhilei Ren, Xiaochen Li, Zhipeng Yang, Yaxin Duan, <strong>Ming Fan</strong>, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="software" lang="en">
-            <a href="https://doi.org/10.1109/TSE.2026.3716306" target="_blank" rel="noopener noreferrer">
-              <div class="venue">IEEE TSE <time>2026</time></div>
-              <div>
-                <h3>RPHunter: Unveiling Rug Pull Schemes in Crypto Token via Code-and-Transaction Fusion Analysis</h3>
-                <p>Hao Wu, Haijun Wang, Shangwang Li, Yin Wu, <strong>Ming Fan</strong>, Wuxia Jin, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="software" lang="en">
-            <a href="https://doi.org/10.1145/3832127" target="_blank" rel="noopener noreferrer">
-              <div class="venue">ISSTA <time>2026</time></div>
-              <div>
-                <h3>Tracing the Shadows: Automatic Tracking and Analysis of Crypto Money Laundering via Transaction Semantic Analysis</h3>
-                <p>Hao Wu, Haijun Wang, Shangwang Li, Yin Wu, <strong>Ming Fan</strong>, Ting Liu, Xiapu Luo</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="software" lang="en">
-            <a href="https://doi.org/10.1145/3832106" target="_blank" rel="noopener noreferrer">
-              <div class="venue">ISSTA <time>2026</time></div>
-              <div>
-                <h3>TrapHunter: Exposing Covert Pathways in Trap Token Contracts</h3>
-                <p>Yin Wu, Yixuan Liu, Yi Li, Chenyang Peng, Hao Wu, <strong>Ming Fan</strong>, Ting Liu, Haijun Wang</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="ai software" lang="en">
-            <a href="https://doi.org/10.1145/3832258" target="_blank" rel="noopener noreferrer">
-              <div class="venue">ISSTA <time>2026</time></div>
-              <div>
-                <h3>Revisiting Graph Representations for ML-Based Binary Code Similarity Detection: A Systematic Study</h3>
-                <p>Tengteng Yang, Yikun Hu, Jican Zhang, Lei Xue, <strong>Ming Fan</strong>, Liang Zhang</p>
               </div>
               <svg aria-hidden="true"><use href="#external"/></svg>
             </a>
@@ -399,112 +169,12 @@
               <svg aria-hidden="true"><use href="#external"/></svg>
             </a>
           </li>
-          <li data-area="ai" lang="en">
-            <a href="https://aclanthology.org/2025.emnlp-main.1630/" target="_blank" rel="noopener noreferrer">
-              <div class="venue">EMNLP <time>2025</time></div>
-              <div>
-                <h3>RAG+: Enhancing Retrieval-Augmented Generation with Application-Aware Reasoning</h3>
-                <p>Yu Wang, Shiwan Zhao, Zhihu Wang, <strong>Ming Fan</strong>*, Xicheng Zhang, Yubo Zhang, Zhengfan Wang, Heyuan Huang, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="ai software" lang="en">
-            <a href="https://doi.org/10.1145/3715722" target="_blank" rel="noopener noreferrer">
-              <div class="venue">FSE <time>2025</time></div>
-              <div>
-                <h3>On-demand Scenario Generation for Testing Automated Driving Systems</h3>
-                <p>Songyang Yan, Xiaodong Zhang, Kunkun Hao, Haojie Xin, Yonggang Luo, Jucheng Yang, <strong>Ming Fan</strong>, Yang Chao, Jun Sun, Zijiang Yang</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="ai" data-alias="大语言模型越狱攻击: 模型、根因及其攻防演化" lang="zh-CN">
-            <a href="https://doi.org/10.1360/SSI-2024-0196" target="_blank" rel="noopener noreferrer">
-              <div class="venue">中国科学：信息科学 <time>2025</time></div>
-              <div>
-                <h3>大语言模型越狱攻击：模型、根因及其攻防演化</h3><span class="translation" lang="en">Jailbreaking large language models: models, origins, and evolution of attacks and defenses</span>
-                <p>李希陶、吴江、郑庆华、王海军、<strong>范铭</strong>、胡帅、郭家琪、刘烃</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="software" lang="zh-CN">
-            <a href="https://doi.org/10.13328/j.cnki.jos.007335" target="_blank" rel="noopener noreferrer">
-              <div class="venue">软件学报 <time>2025</time></div>
-              <div>
-                <h3>面向函数内联场景的二进制到源代码函数相似性检测方法</h3><span class="translation" lang="en">Binary-to-source function similarity detection for inlined functions</span>
-                <p>贾昂、<strong>范铭</strong>*、徐茜、晋武侠、王海军、刘烃</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="mobile software" lang="en">
-            <a href="https://doi.org/10.1109/ICSE55347.2025.00062" target="_blank" rel="noopener noreferrer">
-              <div class="venue">ICSE <time>2025</time></div>
-              <div>
-                <h3>The Design Smells Breaking the Boundary between Android Variants and AOSP</h3>
-                <p>Wuxia Jin, Jiaowei Shang, Jianguo Zheng, Mengjie Sun, Zhenyu Huang, <strong>Ming Fan</strong>, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="mobile" lang="en">
-            <a href="https://doi.org/10.1109/TSE.2024.3479288" target="_blank" rel="noopener noreferrer">
-              <div class="venue">IEEE TSE <time>2024</time></div>
-              <div>
-                <h3>Do as You Say: Consistency Detection of Data Practice in Program Code and Privacy Policy in Mini-App</h3>
-                <p>Yin Wang, <strong>Ming Fan</strong>*, Junfeng Liu, Junjie Tao, Wuxia Jin, Haijun Wang, Qi Xiong, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="software" lang="en">
-            <a href="https://doi.org/10.1109/TSE.2024.3449564" target="_blank" rel="noopener noreferrer">
-              <div class="venue">IEEE TSE <time>2024</time></div>
-              <div>
-                <h3>3Erefactor: Effective, Efficient and Executable Refactoring Recommendation for Software Architectural Consistency</h3>
-                <p>Jingwen Liu, Wuxia Jin, Junhui Zhou, Qiong Feng, <strong>Ming Fan</strong>, Haijun Wang, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
           <li data-area="mobile" data-selected lang="en">
             <a href="https://doi.org/10.1145/3691620.3695534" target="_blank" rel="noopener noreferrer">
               <div class="venue">ASE <time>2024</time></div>
               <div>
                 <h3>MiniChecker: Detecting Data Privacy Risk of Abusive Permission Request Behavior in Mini-Programs</h3>
                 <p>Yin Wang, <strong>Ming Fan</strong>*, Hao Zhou, Haijun Wang, Wuxia Jin, Jiajia Li, Wenbo Chen, Shijie Li, Yu Zhang, Deqiang Han, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="mobile" lang="en">
-            <a href="https://doi.org/10.1145/3691620.3695528" target="_blank" rel="noopener noreferrer">
-              <div class="venue">ASE <time>2024</time></div>
-              <div>
-                <h3>Giving without Notifying: Assessing Compliance of Data Transmission in Android Apps</h3>
-                <p><strong>Ming Fan</strong>, Jifei Shi, Yin Wang, Le Yu, Xicheng Zhang, Haijun Wang, Wuxia Jin, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="software" lang="en">
-            <a href="https://doi.org/10.1145/3691620.3695526" target="_blank" rel="noopener noreferrer">
-              <div class="venue">ASE <time>2024</time></div>
-              <div>
-                <h3>Skyeye: Detecting Imminent Attacks via Analyzing Adversarial Smart Contracts</h3>
-                <p>Haijun Wang, Yurui Hu, Hao Wu, Dijun Liu, Chenyang Peng, Yin Wu, <strong>Ming Fan</strong>, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="ai software" lang="en">
-            <a href="https://doi.org/10.1145/3691620.3695482" target="_blank" rel="noopener noreferrer">
-              <div class="venue">ASE <time>2024</time></div>
-              <div>
-                <h3>AdvSCanner: Generating Adversarial Smart Contracts to Exploit Reentrancy Vulnerabilities Using LLM and Static Analysis</h3>
-                <p>Yin Wu, Xiaofei Xie, Chenyang Peng, Dijun Liu, Hao Wu, <strong>Ming Fan</strong>, Ting Liu, Haijun Wang</p>
               </div>
               <svg aria-hidden="true"><use href="#external"/></svg>
             </a>
@@ -519,405 +189,16 @@
               <svg aria-hidden="true"><use href="#external"/></svg>
             </a>
           </li>
-          <li data-area="mobile" lang="zh-CN">
-            <a href="https://doi.org/10.13328/j.cnki.jos.007121" target="_blank" rel="noopener noreferrer">
-              <div class="venue">软件学报 <time>2024</time></div>
-              <div>
-                <h3>移动应用隐私权声明内容合规性检验方法</h3><span class="translation" lang="en">Checking the compliance of privacy policy content in mobile applications</span>
-                <p>王寅、<strong>范铭</strong>*、陶俊杰、雷靖薏、晋武侠、韩德强、刘烃</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="software" data-selected lang="en">
-            <a href="https://doi.org/10.1145/3597503.3639080" target="_blank" rel="noopener noreferrer">
-              <div class="venue">ICSE <time>2024</time></div>
-              <div>
-                <h3>Cross-Inlining Binary Function Similarity Detection</h3>
-                <p>Ang Jia, <strong>Ming Fan</strong>*, Xi Xu, Wuxia Jin, Haijun Wang, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="software" lang="en">
-            <a href="https://doi.org/10.1145/3597503.3640325" target="_blank" rel="noopener noreferrer">
-              <div class="venue">ICSE <time>2024</time></div>
-              <div>
-                <h3>PyAnalyzer: An Effective and Practical Approach for Dependency Extraction from Python Code</h3>
-                <p>Wuxia Jin, Shuo Xu, Dawei Chen, Jiajun He, Dinghong Zhong, <strong>Ming Fan</strong>, Hongxu Chen, Huijia Zhang, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="mobile" lang="en">
-            <a href="https://doi.org/10.1145/3605762.3624429" target="_blank" rel="noopener noreferrer">
-              <div class="venue">SaTS <time>2023</time></div>
-              <div>
-                <h3>MUID: Detecting Sensitive User Inputs in Miniapp Ecosystems</h3>
-                <p>Ziqiang Yan, <strong>Ming Fan</strong>*, Yin Wang, Jifei Shi, Haoran Wang, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="software" lang="en">
-            <a href="https://doi.org/10.1109/TSE.2023.3332732" target="_blank" rel="noopener noreferrer">
-              <div class="venue">IEEE TSE <time>2023</time></div>
-              <div>
-                <h3>PatchDiscovery: Patch Presence Test for Identifying Binary Vulnerabilities Based on Key Basic Blocks</h3>
-                <p>Xi Xu, Qinghua Zheng, Zheng Yan, <strong>Ming Fan</strong>, Ang Jia, Zhaohui Zhou, Haijun Wang, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="mobile software" lang="en">
-            <a href="https://doi.org/10.1109/ICSE48619.2023.00144" target="_blank" rel="noopener noreferrer">
-              <div class="venue">ICSE <time>2023</time></div>
-              <div>
-                <h3>Dependency Facade: The Coupling and Conflicts between Android Framework and Its Customization</h3>
-                <p>Wuxia Jin, Yitong Dai, Jianguo Zheng, Yu Qu, <strong>Ming Fan</strong>, Zhenyu Huang, Dezhi Huang, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="software" lang="en">
-            <a href="https://doi.org/10.1145/3561385" target="_blank" rel="noopener noreferrer">
-              <div class="venue">ACM TOSEM <time>2023</time></div>
-              <div>
-                <h3>1-to-1 or 1-to-n? Investigating the Effect of Function Inlining on Binary Similarity Analysis</h3>
-                <p>Ang Jia, <strong>Ming Fan</strong>*, Wuxia Jin, Xi Xu, Zhaohui Zhou, Qiyi Tang, Sen Nie, Shi Wu, Ting Liu*</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="ai" lang="en">
-            <a href="https://doi.org/10.1109/TDSC.2022.3194642" target="_blank" rel="noopener noreferrer">
-              <div class="venue">IEEE TDSC <time>2023</time></div>
-              <div>
-                <h3>Can We Mitigate Backdoor Attack Using Adversarial Detection Methods?</h3>
-                <p>Kaidi Jin, Tianwei Zhang, Chao Shen, Yufei Chen, <strong>Ming Fan</strong>, Chenhao Lin, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="ai" lang="en">
-            <a href="https://doi.org/10.1145/3533767.3534225" target="_blank" rel="noopener noreferrer">
-              <div class="venue">ISSTA <time>2022</time></div>
-              <div>
-                <h3>One Step Further: Evaluating Interpreters using Metamorphic Testing</h3>
-                <p><strong>Ming Fan</strong>, Jiali Wei, Wuxia Jin, Zhou Xu, Wenying Wei, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="ai" lang="en">
-            <a href="https://doi.org/10.1145/3510003.3510137" target="_blank" rel="noopener noreferrer">
-              <div class="venue">ICSE <time>2022</time></div>
-              <div>
-                <h3>Explanation-Guided Fairness Testing through Genetic Algorithm</h3>
-                <p><strong>Ming Fan</strong>, Wenying Wei, Wuxia Jin, Zijiang Yang, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="ai software" lang="en">
-            <a href="https://doi.org/10.1145/3510457.3513036" target="_blank" rel="noopener noreferrer">
-              <div class="venue">ICSE-SEIP <time>2022</time></div>
-              <div>
-                <h3>Testing Machine Learning Systems in Industry: An Empirical Study</h3>
-                <p>Shuyue Li, Jiaqi Guo, Jian-Guang Lou, <strong>Ming Fan</strong>, Ting Liu, Dongmei Zhang</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="software" lang="en">
-            <a href="https://doi.org/10.1109/TR.2022.3162694" target="_blank" rel="noopener noreferrer">
-              <div class="venue">IEEE TR <time>2022</time></div>
-              <div>
-                <h3>ConcSpectre: Be Aware of Forthcoming Malware Hidden in Concurrent Programs</h3>
-                <p>Yang Liu, Zisen Xu, <strong>Ming Fan</strong>*, Yu Hao, Kai Chen, Hao Chen, Yan Cai, Zijiang Yang, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="software" lang="en">
-            <a href="https://doi.org/10.1109/ASE51524.2021.9678947" target="_blank" rel="noopener noreferrer">
-              <div class="venue">ASE <time>2021</time></div>
-              <div>
-                <h3>Where to Start: Studying Type Annotation Practices in Python</h3>
-                <p>Wuxia Jin, Dinghong Zhong, Zifan Ding, <strong>Ming Fan</strong>, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="ai" lang="en">
-            <a href="https://doi.org/10.1109/TIFS.2021.3103064" target="_blank" rel="noopener noreferrer">
-              <div class="venue">IEEE TIFS <time>2021</time></div>
-              <div>
-                <h3>Text Backdoor Detection Using An Interpretable RNN Abstract Model</h3>
-                <p><strong>Ming Fan</strong>, Ziliang Si, Xiaofei Xie, Yang Liu, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="ai" lang="en">
-            <a href="https://doi.org/10.18653/v1/2021.acl-long.180" target="_blank" rel="noopener noreferrer">
-              <div class="venue">ACL-IJCNLP <time>2021</time></div>
-              <div>
-                <h3>Chase: A Large-Scale and Pragmatic Chinese Dataset for Cross-Database Context-Dependent Text-to-SQL</h3>
-                <p>Jiaqi Guo, Ziliang Si, Yu Wang, Qian Liu, <strong>Ming Fan</strong>, Jianguang Lou, Zijiang Yang, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="software" lang="en">
-            <a href="https://doi.org/10.1109/ICSE43902.2021.00084" target="_blank" rel="noopener noreferrer">
-              <div class="venue">ICSE <time>2021</time></div>
-              <div>
-                <h3>Interpretation-enabled software reuse detection based on a multi-level birthmark model</h3>
-                <p>Xi Xu, Qinghua Zheng, Zheng Yan, <strong>Ming Fan</strong>, Ang Jia, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="software" lang="en">
-            <a href="https://qrs21.techconf.org/track/award" target="_blank" rel="noopener noreferrer">
-              <div class="venue">QRS <time>2021</time></div>
-              <div>
-                <h3>ConcSpectre: Be Aware of Forthcoming Malware Hidden in Concurrent Programs</h3>
-                <p>Yang Liu, <strong>Ming Fan</strong>*, Ting Liu, Yu Hao, Zisen Xu, Kai Chen, Hao Chen, Yan Cai</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="ai software" data-alias="面向程序缺陷预测的网络嵌入特征研究" lang="zh-CN">
-            <a href="https://jcs.iie.ac.cn/ch/reader/view_abstract.aspx?file_no=20210303" target="_blank" rel="noopener noreferrer">
-              <div class="venue">信息安全学报 <time>2021</time></div>
-              <div>
-                <h3>面向软件缺陷预测的网络嵌入特征研究</h3><span class="translation" lang="en">Network embedding features for software defect prediction</span>
-                <p>刘靖雯、晋武侠、屈宇、金洋旭、<strong>范铭</strong></p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="mobile ai" lang="en">
-            <a href="https://doi.org/10.1109/TIFS.2020.3021924" target="_blank" rel="noopener noreferrer">
-              <div class="venue">IEEE TIFS <time>2021</time></div>
-              <div>
-                <h3>Can We Trust Your Explanations? Sanity Checks for Interpreters in Android Malware Analysis</h3>
-                <p><strong>Ming Fan</strong>, Wenying Wei, Xiaofei Xie, Yang Liu, Xiaohong Guan, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="mobile" lang="en">
-            <a href="https://doi.org/10.1109/ISSRE5003.2020.00032" target="_blank" rel="noopener noreferrer">
-              <div class="venue">ISSRE <time>2020</time></div>
-              <div>
-                <h3>An Empirical Evaluation of GDPR Compliance Violations in Android mHealth Apps</h3>
-                <p><strong>Ming Fan</strong>, Le Yu, Sen Chen, Hao Zhou, Xiapu Luo, Shuyue Li, Yang Liu, Jun Liu, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="software" lang="en">
-            <a href="https://doi.org/10.1145/3379597.3387439" target="_blank" rel="noopener noreferrer">
-              <div class="venue">MSR <time>2020</time></div>
-              <div>
-                <h3>From Innovations to Prospects: What Is Hidden Behind Cryptocurrencies?</h3>
-                <p>Ang Jia, <strong>Ming Fan</strong>, Xi Xu, Di Cui, Wenying Wei, Zijiang Yang, Kai Ye, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="mobile" lang="zh-CN">
-            <a href="https://doi.org/10.1360/SSI-2019-0149" target="_blank" rel="noopener noreferrer">
-              <div class="venue">中国科学：信息科学 <time>2020</time></div>
-              <div>
-                <h3>安卓恶意软件检测方法综述</h3><span class="translation" lang="en">Android malware detection: a survey</span>
-                <p><strong>范铭</strong>、刘烃、刘均、罗夏朴、于乐、管晓宏</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="software" lang="en">
-            <a href="https://doi.org/10.1109/SANER48275.2020.9054847" target="_blank" rel="noopener noreferrer">
-              <div class="venue">SANER-ERA <time>2020</time></div>
-              <div>
-                <h3>Revisiting the Challenges and Opportunities in Software Plagiarism Detection</h3>
-                <p>Xi Xu, <strong>Ming Fan</strong>, Ang Jia, Yin Wang, Zheng Yan, Qinghua Zheng, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="mobile software" lang="en">
-            <a href="https://doi.org/10.1145/3377813.3381355" target="_blank" rel="noopener noreferrer">
-              <div class="venue">ICSE-SEIP <time>2020</time></div>
-              <div>
-                <h3>Automated Bug Reproduction from User Reviews for Android Applications</h3>
-                <p>Shuyue Li, Jiaqi Guo, <strong>Ming Fan</strong>, Jianguang Lou, Qinghua Zheng, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="mobile" lang="en">
-            <a href="https://doi.org/10.1109/TR.2019.2926129" target="_blank" rel="noopener noreferrer">
-              <div class="venue">IEEE TR <time>2020</time></div>
-              <div>
-                <h3>CTDroid: Leveraging a Corpus of Technical Blogs for Android Malware Analysis</h3>
-                <p><strong>Ming Fan</strong>, Xiapu Luo, Jun Liu, Chunyin Nong, Qinghua Zheng, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="mobile ai" lang="en">
-            <a href="https://doi.org/10.1109/ICSE.2019.00085" target="_blank" rel="noopener noreferrer">
-              <div class="venue">ICSE <time>2019</time></div>
-              <div>
-                <h3>Graph Embedding based Familial Analysis of Android Malware using Unsupervised Learning</h3>
-                <p><strong>Ming Fan</strong>, Xiapu Luo, Jun Liu, Meng Wang, Chunyin Nong, Qinghua Zheng, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="mobile" lang="en">
-            <a href="https://doi.org/10.1109/TIFS.2018.2806891" target="_blank" rel="noopener noreferrer">
-              <div class="venue">IEEE TIFS <time>2018</time></div>
-              <div>
-                <h3>Android Malware Familial Classification and Representative Sample Selection via Frequent Subgraph Analysis</h3>
-                <p><strong>Ming Fan</strong>, Jun Liu, Xiapu Luo, Kai Chen, Zhenzhou Tian, Qinghua Zheng, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="software" lang="en">
-            <a href="https://doi.org/10.1109/TSE.2017.2688383" target="_blank" rel="noopener noreferrer">
-              <div class="venue">IEEE TSE <time>2018</time></div>
-              <div>
-                <h3>Reviving Sequential Program Birthmarking for Multi-threaded Software Plagiarism Detection</h3>
-                <p>Zhenzhou Tian, Ting Liu, Qinghua Zheng, Eryue Zhuang, <strong>Ming Fan</strong>, Zijiang Yang</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="mobile" lang="en">
-            <a href="https://doi.org/10.1109/TIFS.2017.2687880" target="_blank" rel="noopener noreferrer">
-              <div class="venue">IEEE TIFS <time>2017</time></div>
-              <div>
-                <h3>DAPASA: Detecting Android Piggybacked Apps Through Sensitive Subgraph Analysis</h3>
-                <p><strong>Ming Fan</strong>, Jun Liu, Wei Wang, Haifei Li, Zhenzhou Tian, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="mobile" lang="en">
-            <a href="https://doi.org/10.1109/ISSRE.2016.14" target="_blank" rel="noopener noreferrer">
-              <div class="venue">ISSRE <time>2016</time></div>
-              <div>
-                <h3>Frequent Subgraph based Familial Classification of Android Malware</h3>
-                <p><strong>Ming Fan</strong>, Jun Liu, Xiapu Luo, Kai Chen, Tianyi Chen, Zhenzhou Tian, Xiaodong Zhang, Qinghua Zheng, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="software" lang="en">
-            <a href="https://doi.org/10.1016/j.jss.2016.06.014" target="_blank" rel="noopener noreferrer">
-              <div class="venue">JSS <time>2016</time></div>
-              <div>
-                <h3>Exploiting thread-related system calls for plagiarism detection of multithreaded programs</h3>
-                <p>Zhenzhou Tian, Ting Liu, Qinghua Zheng, <strong>Ming Fan</strong>, Eryue Zhuang, Zijiang Yang</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="software" lang="en">
-            <a href="https://doi.org/10.1109/TSE.2015.2454508" target="_blank" rel="noopener noreferrer">
-              <div class="venue">IEEE TSE <time>2015</time></div>
-              <div>
-                <h3>Software Plagiarism Detection with Birthmarks Based on Dynamic Key Instruction Sequences</h3>
-                <p>Zhenzhou Tian, Qinghua Zheng, Ting Liu, <strong>Ming Fan</strong>, Eryue Zhuang, Zijiang Yang</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="software" lang="en">
-            <a href="https://fanmingxjtu.github.io/papers/SEKE-14-demo.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="venue">SEKE <time>2014</time></div>
-              <div>
-                <h3>DBPD: A Dynamic Birthmark-based Software Plagiarism Detection Tool</h3>
-                <p>Zhenzhou Tian, Qinghua Zheng, <strong>Ming Fan</strong>, Eryue Zhuang, Haijun Wang, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="software" lang="en">
-            <a href="https://doi.org/10.1145/2597008.2597143" target="_blank" rel="noopener noreferrer">
-              <div class="venue">ICPC <time>2014</time></div>
-              <div>
-                <h3>Plagiarism detection for multithreaded software based on thread-aware software birthmarks</h3>
-                <p>Zhenzhou Tian, Qinghua Zheng, Ting Liu, <strong>Ming Fan</strong>, Xiaodong Zhang, Zijiang Yang</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="software" lang="en">
-            <a href="https://doi.org/10.1109/HPCC.and.EUC.2013.93" target="_blank" rel="noopener noreferrer">
-              <div class="venue">HPCC <time>2013</time></div>
-              <div>
-                <h3>DKISB: Dynamic key instruction sequence birthmark for software plagiarism detection</h3>
-                <p>Zhenzhou Tian, Qinghua Zheng, Ting Liu, <strong>Ming Fan</strong></p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
         </ol>
-        <p class="no-results" hidden data-en="No matches. Try another keyword or reset the filters.">没有找到匹配的论文，请更换关键词或重置筛选。</p>
-        <div class="list-foot">
-          <span data-en="* Corresponding author as marked by XJTU">* 通讯作者，按学校主页标注</span>
-          <button class="expand" hidden aria-controls="paper-list" aria-expanded="false"></button>
-        </div>
-      </div>
-    </section>
-
-    <section id="honors" class="wrap block" aria-labelledby="honors-heading">
-      <div class="section-bar">
-        <h2 id="honors-heading"><span data-en="Selected Honors">荣誉奖励</span><small lang="en">Selected Honors</small></h2>
-        <a class="more" href="https://faculty.xjtu.edu.cn/mingfan/zh_CN/zdylm/995670/list/index.htm" target="_blank" rel="noopener noreferrer">
-          <span data-en="More honors">更多荣誉</span><svg aria-hidden="true"><use href="#external"/></svg>
-        </a>
-      </div>
-      <ul class="honors">
-        <li><time>2026</time><a href="https://conf.researchr.org/details/icse-2026/icse-2026-research-track/112/WhisperCatcher-Demystifying-Unauthorized-and-Encrypted-Private-Data-Transmission-in-" target="_blank" rel="noopener noreferrer">
-          <span data-en="ICSE Distinguished Paper Award for WhisperCatcher">ICSE 杰出论文奖 · WhisperCatcher</span><svg aria-hidden="true"><use href="#external"/></svg>
-        </a></li>
-        <li><time>2024</time><a href="https://conf.researchr.org/info/ase-2024/awards" target="_blank" rel="noopener noreferrer">
-          <span data-en="ASE Distinguished Paper Award for MiniChecker">ASE 杰出论文奖 · MiniChecker</span><svg aria-hidden="true"><use href="#external"/></svg>
-        </a></li>
-        <li><time>2023</time><span data-en="Best Paper Award, ACM CCS Workshop on Secure and Trustworthy Superapps (SaTS)">ACM CCS 研讨会 SaTS 最佳论文奖</span></li>
-        <li><time>2022</time><span data-en="First Prize in Natural Sciences, Ministry of Education of China (third contributor)">教育部自然科学一等奖（排名第三）</span></li>
-        <li><time>2021</time><span data-en="QRS Best Paper Award">QRS 最佳论文奖</span></li>
-      </ul>
-    </section>
-
-    <section id="contact" class="block" aria-labelledby="contact-heading">
-      <div class="wrap contact-content">
-        <div>
-          <h2 id="contact-heading"><span data-en="Contact">联系方式</span><small lang="en">Contact</small></h2>
-          <p data-en="I welcome research collaborations. Our group welcomes prospective doctoral and master’s students and undergraduate interns in cybersecurity, automation, computer science, software engineering, communications and electrical engineering. Tell us about your research interests and experience by email.">欢迎来信交流研究与合作。课题组常年招收网络安全、自动化、计算机、软件工程、信息与通信、电气等方向的博士生、硕士生及本科实习生。来信时欢迎介绍你的研究兴趣和经历。</p>
-        </div>
-        <div class="email-line">
-          <svg aria-hidden="true"><use href="#mail"/></svg>
-          <a href="mailto:mingfan@xjtu.edu.cn">mingfan@xjtu.edu.cn</a>
-          <button class="copy" hidden aria-label="复制邮箱地址" data-label="Copy email address">
-            <svg aria-hidden="true"><use href="#copy"/></svg>
-          </button>
-        </div>
+        <div class="list-foot"><span data-en="* Corresponding author as marked by XJTU">* 通讯作者，按学校主页标注</span></div>
       </div>
     </section>
   </main>
   <footer>
     <div class="wrap">
       <span>© Ming Fan <span aria-hidden="true">·</span> <span data-en="Xi’an Jiaotong University">西安交通大学</span></span>
-      <a href="#home"><span data-en="Back to top">返回顶部</span><svg aria-hidden="true"><use href="#up"/></svg></a>
+      <a class="cv" href="./profile.html"><span data-en="Academic profile">学术履历</span></a>
+      <a href="#main"><span data-en="Back to top">返回顶部</span><svg aria-hidden="true"><use href="#up"/></svg></a>
     </div>
   </footer>
   <div id="notice" role="status"></div>
