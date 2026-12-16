@@ -11,7 +11,7 @@
   if (page === 'index') {
     const anchor = location.hash.slice(1);
     const lang = params.get('lang') === 'en' ? '?lang=en' : '';
-    if (['about', 'education', 'research', 'contact'].includes(anchor)) {
+    if (['about', 'education', 'experience', 'research', 'contact'].includes(anchor)) {
       location.replace('./profile.html' + lang + location.hash);
       return;
     }

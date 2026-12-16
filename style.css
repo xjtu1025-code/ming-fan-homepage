@@ -114,18 +114,28 @@ nav a[aria-current]::after { transform: scaleX(1) }
 .bio p+p { margin-top: 14px }
 html[lang=en] .bio p { line-height: 1.74 }
 #education { scroll-margin-top: 30px }
-.degrees { margin: 0 0 0 6px; padding-left: 25px; border-left: 1px solid #e4d4ca }
-.degrees li { position: relative; line-height: 1.55 }
-.degrees li+li { margin-top: 21px }
-.degrees li::before {
+.timeline { margin-left: 6px; padding-left: 25px; border-left: 1px solid #e4d4ca }
+.timeline li { position: relative; line-height: 1.55 }
+.timeline li+li { margin-top: 21px }
+.timeline li::before {
   content: ""; position: absolute; left: -30px; top: 7px; width: 8px; height: 8px;
   background: var(--red); border-radius: 50%; box-shadow: 0 0 0 4px white;
 }
 .period { color: var(--red); font: 15px/1.6 var(--serif); font-variant-numeric: lining-nums tabular-nums }
-.degrees h3,.projects h3 { font-weight: 600; font-size: 17px; line-height: 1.55 }
-.degrees h3 { margin: 3px 0 }
-.degrees p,.projects p { color: var(--muted); font-size: 14.5px }
-#research { border-top: 1px solid var(--rule) }
+.timeline h3,.projects h3 { font-weight: 600; font-size: 17px; line-height: 1.55 }
+.timeline h3 { margin: 3px 0 }
+.timeline p,.projects p { color: var(--muted); font-size: 14.5px }
+#experience,#research { border-top: 1px solid var(--rule) }
+.positions { margin-top: 28px }
+@media (min-width: 741px) {
+  .positions li { display: grid; grid-template-columns: 164px 1.45fr 1fr; align-items: baseline; gap: 0 24px }
+  .positions h3 { margin: 0; text-wrap: pretty }
+  .positions p { font-size: 16px }
+}
+@media (min-width: 741px) and (max-width: 1040px) {
+  .positions li { grid-template-columns: 148px 1fr }
+  .positions p { grid-column: 2 }
+}
 .topics { --inset: clamp(25px,2.4vw,42px); display: grid; grid-template-columns: 1fr calc((100% + 2 * var(--inset))/3) 1fr; margin-top: 38px }
 .topic { display: flex; gap: 19px; align-items: flex-start; padding-inline: var(--inset) }
 .topic:first-child { padding-left: 0 }
@@ -375,8 +385,8 @@ html[lang=en] .topic p { text-align: left; line-height: 1.7 }
   .more { min-height: 36px; font-size: 14px; gap: 4px }
   .profile-grid { grid-template-columns: 1fr; gap: 36px }
   .bio :is(h2,.page-title),#education :is(h2,.page-title) { margin-bottom: 20px }
-  .degrees { padding-left: 21px }
-  .degrees li::before { left: -26px }
+  .timeline { padding-left: 21px }
+  .timeline li::before { left: -26px }
   .catalog-tools { margin: 18px 0 14px; gap: 12px }
   .filters { gap: 4px }
   .catalog-tools .filters button { padding-inline: 9px }
