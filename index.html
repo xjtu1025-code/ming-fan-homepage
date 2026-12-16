@@ -8,8 +8,8 @@
   <meta name="theme-color" content="#fcf9f4">
   <link rel="icon" type="image/svg+xml" href="./assets/seal.svg">
   <link rel="preload" as="font" href="./assets/name.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./style.css?v=3">
-  <script defer src="./site.js?v=3"></script>
+  <link rel="stylesheet" href="./style.css?v=4">
+  <script defer src="./site.js?v=4"></script>
 </head>
 <body data-page="index">
   <a class="skip" href="#main" data-en="Skip to content">跳到正文</a>
@@ -37,6 +37,7 @@
         <span lang="en">Ming Fan</span>
       </a>
       <nav id="nav" aria-label="主导航" data-label="Main navigation">
+        <a href="./index.html" aria-current="page" data-en="Home">主页</a>
         <a href="./projects.html" data-en="Projects">科研项目</a>
         <a href="./publications.html" data-en="Publications">学术论文</a>
         <a href="./patents.html" data-en="Patents &amp; Software">专利软著</a>
@@ -75,8 +76,8 @@
             </button>
           </div>
           <div class="profiles">
-            <a class="button" href="https://faculty.xjtu.edu.cn/mingfan/" target="_blank" rel="noopener noreferrer">
-              <span data-en="XJTU Profile">学校主页</span><svg aria-hidden="true"><use href="#external"/></svg>
+            <a class="button" href="./profile.html">
+              <span data-en="Profile">学术履历</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg>
             </a>
             <a href="https://dblp.org/pid/63/6525-2.html" target="_blank" rel="noopener noreferrer">
               DBLP<svg aria-hidden="true"><use href="#external"/></svg>
@@ -91,22 +92,100 @@
 
     <section id="honors" class="wrap block" aria-labelledby="honors-heading">
       <div class="section-bar">
-        <h2 id="honors-heading"><span data-en="Selected Honors">荣誉奖励</span><small lang="en">Selected Honors</small></h2>
-        <a class="more" href="https://faculty.xjtu.edu.cn/mingfan/zh_CN/zdylm/995670/list/index.htm" target="_blank" rel="noopener noreferrer">
-          <span data-en="More honors">更多荣誉</span><svg aria-hidden="true"><use href="#external"/></svg>
-        </a>
+        <h2 id="honors-heading"><span data-en="Honors &amp; Awards">荣誉奖励</span><small lang="en">Honors &amp; Awards</small></h2>
       </div>
-      <ul class="honors">
-        <li><time>2026</time><a href="https://conf.researchr.org/details/icse-2026/icse-2026-research-track/112/WhisperCatcher-Demystifying-Unauthorized-and-Encrypted-Private-Data-Transmission-in-" target="_blank" rel="noopener noreferrer">
-          <span data-en="ICSE Distinguished Paper Award for WhisperCatcher">ICSE 杰出论文奖 · WhisperCatcher</span><svg aria-hidden="true"><use href="#external"/></svg>
-        </a></li>
-        <li><time>2024</time><a href="https://conf.researchr.org/info/ase-2024/awards" target="_blank" rel="noopener noreferrer">
-          <span data-en="ASE Distinguished Paper Award for MiniChecker">ASE 杰出论文奖 · MiniChecker</span><svg aria-hidden="true"><use href="#external"/></svg>
-        </a></li>
-        <li><time>2023</time><span data-en="Best Paper Award, ACM CCS Workshop on Secure and Trustworthy Superapps (SaTS)">ACM CCS 研讨会 SaTS 最佳论文奖</span></li>
-        <li><time>2022</time><span data-en="First Prize in Natural Sciences, Ministry of Education of China (third contributor)">教育部自然科学一等奖（排名第三）</span></li>
-        <li><time>2021</time><span data-en="QRS Best Paper Award">QRS 最佳论文奖</span></li>
-      </ul>
+      <div class="honors">
+        <div>
+          <div class="award-year">
+            <h3><time>2026</time></h3>
+            <ul>
+              <li data-en="Wang Kuancheng Young Scholar, Xi’an Jiaotong University">西安交通大学王宽诚青年学者</li>
+              <li data-en="ICSE Distinguished Paper Award for WhisperCatcher">ICSE 杰出论文奖 · WhisperCatcher</li>
+            </ul>
+          </div>
+          <div class="award-year">
+            <h3><time>2025</time></h3>
+            <ul>
+              <li data-en="Shaanxi Outstanding Young Talent Program for Universities">陕西省高校优秀青年人才计划</li>
+            </ul>
+          </div>
+          <div class="award-year">
+            <h3><time>2024</time></h3>
+            <ul>
+              <li data-en="Outstanding Project, Inaugural CCF Industry–Academia Cooperation Fund">CCF 首届产学合作基金优秀项目案例</li>
+              <li data-en="ASE Distinguished Paper Award for MiniChecker">ASE 杰出论文奖 · MiniChecker</li>
+            </ul>
+          </div>
+          <div class="award-year">
+            <h3><time>2023</time></h3>
+            <ul>
+              <li data-en="Best Paper Award, ACM CCS Workshop on Secure and Trustworthy Superapps (SaTS)">ACM CCS 研讨会 SaTS 最佳论文奖</li>
+            </ul>
+          </div>
+          <div class="award-year">
+            <h3><time>2022</time></h3>
+            <ul>
+              <li data-en="First Prize in Natural Sciences, Ministry of Education of China (third contributor)">教育部自然科学一等奖（排名第三）</li>
+              <li data-en="Outstanding Advisor, 1st Huawei Cup China Graduate Cybersecurity Innovation Competition">“华为杯”第一届中国研究生网络安全创新大赛优秀指导教师</li>
+              <li data-en="Young Talent Support Program, Shaanxi Association for Science and Technology">陕西省科协青年人才托举计划</li>
+              <li data-en="First Prize for Scientific and Technological Research Achievements in Shaanxi Universities">陕西省高等学校科学技术研究成果一等奖</li>
+            </ul>
+          </div>
+          <div class="award-year">
+            <h3><time>2021</time></h3>
+            <ul>
+              <li data-en="QRS Best Paper Award">QRS 最佳论文奖</li>
+              <li data-en="Top 100 Doctoral Dissertations in Shaanxi Province">陕西省百篇优秀博士学位论文</li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <div class="award-year">
+            <h3><time>2020</time></h3>
+            <ul>
+              <li data-en="Outstanding Doctoral Dissertation, Shaanxi Computer Federation">陕西省计算机学会优秀博士学位论文</li>
+              <li data-en="Young Talent Support Program, Xi’an Association for Science and Technology">西安市科协青年人才托举计划</li>
+              <li data-en="Shaanxi Gold Award, 6th China International Internet+ College Students Innovation and Entrepreneurship Competition">第六届中国“互联网+”大学生创新创业大赛陕西省金奖</li>
+              <li data-en="Outstanding Young Talent, Category A, Xi’an Jiaotong University">西安交通大学青年优秀人才 A 类</li>
+            </ul>
+          </div>
+          <div class="award-year">
+            <h3><time>2019</time></h3>
+            <ul>
+              <li data-en="International Postdoctoral Exchange Fellowship, Talent Introduction Program">博士后国际交流引进计划</li>
+              <li data-en="Outstanding Doctoral Dissertation Fund, Faculty of Electronic and Information Engineering, Xi’an Jiaotong University">西安交通大学电信学部优博基金</li>
+              <li data-en="Shaanxi Silver Award, 5th China Internet+ College Students Innovation and Entrepreneurship Competition">第五届中国“互联网+”大学生创新创业大赛陕西省银奖</li>
+            </ul>
+          </div>
+          <div class="award-year">
+            <h3><time>2018</time></h3>
+            <ul>
+              <li data-en="Shaanxi Gold Award, 4th China Internet+ College Students Innovation and Entrepreneurship Competition">第四届中国“互联网+”大学生创新创业大赛陕西省金奖</li>
+              <li data-en="NASAC Best Paper Award">NASAC 最佳论文奖</li>
+              <li data-en="National Scholarship for Doctoral Students">博士研究生国家奖学金</li>
+            </ul>
+          </div>
+          <div class="award-year">
+            <h3><time>2017</time></h3>
+            <ul>
+              <li data-en="Special Scholarship in Cybersecurity">网络空间安全专项奖学金</li>
+            </ul>
+          </div>
+          <div class="award-year">
+            <h3><time>2016</time></h3>
+            <ul>
+              <li data-en="ISSRE Best Paper Award">ISSRE 最佳论文奖</li>
+              <li data-en="National Scholarship for Doctoral Students">博士研究生国家奖学金</li>
+            </ul>
+          </div>
+          <div class="award-year">
+            <h3><time>2014</time></h3>
+            <ul>
+              <li data-en="SEKE Best Demo Award">SEKE 最佳演示奖</li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </section>
 
     <section id="projects" class="block selected" aria-labelledby="projects-heading">
@@ -117,12 +196,12 @@
         </div>
         <ol class="projects" id="project-list">
           <li data-group="lead">
-            <div class="period">2023 – 2026</div>
-            <div><h3 data-en="Detecting Unauthorized Disclosure of Personal Data in Mini-Programs">小程序中用户隐私数据的违规泄露行为检测方法</h3><p><span data-en="NSFC General Program · Principal investigator">国家自然科学基金面上项目 · 负责人</span> <span class="grant">62272377</span></p></div>
+            <div class="period">2027.01 – 2030.12</div>
+            <div><h3 data-en="Automatic Generation of Privacy Manifests for HarmonyOS Applications">面向鸿蒙应用的隐私清单自动化生成方法研究</h3><p><span data-en="NSFC General Program · Principal investigator">国家自然科学基金面上项目 · 负责人</span> <span class="grant">62672396</span></p></div>
           </li>
           <li data-group="lead">
-            <div class="period">2022.11 – 2025.10</div>
-            <div><h3 data-en="A Blockchain Demonstration for Trusted Carbon Trading and Carbon Neutrality Management">基于区块链的可信碳交易与碳中和管理示范应用</h3><p><span data-en="National Key R&amp;D Program of China · Subproject lead">国家重点研发计划 · 子课题负责人</span> <span class="grant">2022YFB2703500</span></p></div>
+            <div class="period">2023 – 2026</div>
+            <div><h3 data-en="Detecting Unauthorized Disclosure of Personal Data in Mini-Programs">小程序中用户隐私数据的违规泄露行为检测方法</h3><p><span data-en="NSFC General Program · Principal investigator">国家自然科学基金面上项目 · 负责人</span> <span class="grant">62272377</span></p></div>
           </li>
           <li data-group="lead">
             <div class="period">2020.01 – 2022.12</div>
@@ -136,61 +215,50 @@
       <div class="wrap">
         <div class="section-bar">
           <h2 id="publications-heading"><span data-en="Selected Publications">代表性论文</span><small lang="en">Selected Publications</small></h2>
-          <a class="more" href="./publications.html"><span data-en="All publications">全部论文</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
         </div>
         <ol class="papers" id="paper-list">
-          <li data-area="software" data-selected lang="en">
-            <a href="https://doi.org/10.1145/3803807" target="_blank" rel="noopener noreferrer">
-              <div class="venue">ACM TOSEM <time>2026</time></div>
-              <div>
-                <h3>Towards an Oracle for Binary Decomposition Under Compilation Variance</h3>
-                <p>Ang Jia, He Jiang, Zhilei Ren, Xiaochen Li, Zhipeng Yang, Yaxin Duan, <strong>Ming Fan</strong>, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
+          <li data-area="mobile" data-selected lang="en">
+            <div class="venue">ICSE <time>2026</time> <span class="rank">CCF A</span></div>
+            <div>
+              <h3>WhisperCatcher: Demystifying Unauthorized and Encrypted Private Data Transmission in Android Applications</h3>
+              <p>Zhaoyu Qiu, <strong>Ming Fan</strong>*, Bocan Ma, Yutian Tang, Lei Xue, Haijun Wang, Ting Liu</p>
+              <p class="citation"><cite>IEEE/ACM 48th International Conference on Software Engineering</cite> · <span class="dates">2026.04.12–04.18</span> · <span class="pages">pp. 2122–2134</span> · <span class="doi">DOI 10.1145/3744916.3773154</span></p>
+            </div>
           </li>
           <li data-area="mobile" data-selected lang="en">
-            <a href="https://doi.org/10.1145/3744916.3773154" target="_blank" rel="noopener noreferrer">
-              <div class="venue">ICSE <time>2026</time></div>
-              <div>
-                <h3>WhisperCatcher: Demystifying Unauthorized and Encrypted Private Data Transmission in Android Applications</h3>
-                <p>Zhaoyu Qiu, <strong>Ming Fan</strong>*, Bocan Ma, Yutian Tang, Lei Xue, Haijun Wang, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
-          </li>
-          <li data-area="mobile ai" data-selected data-alias="Interpretable Defense against Structural Adversarial Attacks on Android Malware Detection" lang="en">
-            <a href="https://doi.org/10.1109/TIFS.2025.3639962" target="_blank" rel="noopener noreferrer">
-              <div class="venue">IEEE TIFS <time>2025</time></div>
-              <div>
-                <h3>Interpretable Defense Against Structural Adversarial Attacks on Android Malware Detection</h3>
-                <p>Wenying Wei, Kaifa Zhao, Hao Zhou, Jianfeng Li, Shuohan Wu, <strong>Ming Fan</strong>, Xiapu Luo, Ting Wang, Kai Zhou, Ting Liu, Yuzhe Tang</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
+            <div class="venue">ASE <time>2024</time> <span class="rank">CCF A</span></div>
+            <div>
+              <h3>MiniChecker: Detecting Data Privacy Risk of Abusive Permission Request Behavior in Mini-Programs</h3>
+              <p>Yin Wang, <strong>Ming Fan</strong>*, Hao Zhou, Haijun Wang, Wuxia Jin, Jiajia Li, Wenbo Chen, Shijie Li, Yu Zhang, Deqiang Han, Ting Liu</p>
+              <p class="citation"><cite>39th IEEE/ACM International Conference on Automated Software Engineering</cite> · <span class="dates">2024.10.27–11.01</span> · <span class="pages">pp. 1667–1679</span> · <span class="doi">DOI 10.1145/3691620.3695534</span></p>
+            </div>
           </li>
           <li data-area="mobile" data-selected lang="en">
-            <a href="https://doi.org/10.1145/3691620.3695534" target="_blank" rel="noopener noreferrer">
-              <div class="venue">ASE <time>2024</time></div>
-              <div>
-                <h3>MiniChecker: Detecting Data Privacy Risk of Abusive Permission Request Behavior in Mini-Programs</h3>
-                <p>Yin Wang, <strong>Ming Fan</strong>*, Hao Zhou, Haijun Wang, Wuxia Jin, Jiajia Li, Wenbo Chen, Shijie Li, Yu Zhang, Deqiang Han, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
+            <div class="venue">ASE <time>2024</time> <span class="rank">CCF A</span></div>
+            <div>
+              <h3>Giving without Notifying: Assessing Compliance of Data Transmission in Android Apps</h3>
+              <p><strong>Ming Fan</strong>, Jifei Shi, Yin Wang, Le Yu, Xicheng Zhang, Haijun Wang, Wuxia Jin, Ting Liu</p>
+              <p class="citation"><cite>39th IEEE/ACM International Conference on Automated Software Engineering</cite> · <span class="dates">2024.10.27–11.01</span> · <span class="pages">pp. 1595–1606</span> · <span class="doi">DOI 10.1145/3691620.3695528</span></p>
+            </div>
           </li>
-          <li data-area="ai" data-selected data-alias="BDMMT: Backdoor Sample Detection for Language Models through Model Mutation Testing" lang="en">
-            <a href="https://doi.org/10.1109/TIFS.2024.3376968" target="_blank" rel="noopener noreferrer">
-              <div class="venue">IEEE TIFS <time>2024</time></div>
-              <div>
-                <h3>BDMMT: Backdoor Sample Detection for Language Models Through Model Mutation Testing</h3>
-                <p>Jiali Wei, <strong>Ming Fan</strong>*, Wenjing Jiao, Wuxia Jin, Ting Liu</p>
-              </div>
-              <svg aria-hidden="true"><use href="#external"/></svg>
-            </a>
+          <li data-area="mobile" data-selected lang="en">
+            <div class="venue">IEEE TSE <time>2024</time> <span class="rank">CCF A</span></div>
+            <div>
+              <h3>Do as You Say: Consistency Detection of Data Practice in Program Code and Privacy Policy in Mini-App</h3>
+              <p>Yin Wang, <strong>Ming Fan</strong>*, Junfeng Liu, Junjie Tao, Wuxia Jin, Haijun Wang, Qi Xiong, Ting Liu</p>
+              <p class="citation"><cite>IEEE Transactions on Software Engineering</cite> · vol. 50, no. 12 · <span class="pages">pp. 3225–3248</span> · <span class="doi">DOI 10.1109/TSE.2024.3479288</span></p>
+            </div>
+          </li>
+          <li data-area="ai" data-selected lang="en">
+            <div class="venue">ICSE <time>2022</time> <span class="rank">CCF A</span></div>
+            <div>
+              <h3>Explanation-Guided Fairness Testing through Genetic Algorithm</h3>
+              <p><strong>Ming Fan</strong>, Wenying Wei, Wuxia Jin, Zijiang Yang, Ting Liu</p>
+              <p class="citation"><cite>44th International Conference on Software Engineering</cite> · <span data-en="May 10–13, 2022 (online) and May 25–27, 2022 (in person)">2022.05.10–05.13（线上）、05.25–05.27（现场）</span> · <span class="pages">pp. 871–882</span> · <span class="doi">DOI 10.1145/3510003.3510137</span></p>
+            </div>
           </li>
         </ol>
-        <div class="list-foot"><span data-en="* Corresponding author as marked by XJTU">* 通讯作者，按学校主页标注</span></div>
+        <div class="list-foot"><span data-en="* Corresponding author">* 通讯作者</span></div>
       </div>
     </section>
   </main>

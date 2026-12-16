@@ -88,14 +88,14 @@ nav a[aria-current]::after { transform: scaleX(1) }
 .affiliation>svg,.email-line>svg { width: 19px; height: 19px; color: var(--muted) }
 .copy { color: #7b756e; padding: 8px; margin-left: -10px; display: inline-flex; align-items: center; justify-content: center }
 .copy svg { width: 16px; height: 16px }
-.profiles,.profiles a,.more,.honors a,footer a { display: flex; align-items: center }
+.profiles,.profiles a,.more,footer a { display: flex; align-items: center }
 .profiles { gap: 28px; margin-top: 30px }
-.profiles a,.more,footer a,.honors a { gap: 7px }
+.profiles a,.more,footer a { gap: 7px }
 .profiles a { min-height: 44px; font-size: 15px; font-weight: 550; white-space: nowrap }
-.profiles a svg,.more svg,.honors svg,footer svg { width: 15px; height: 15px }
+.profiles a svg,.more svg,footer svg { width: 15px; height: 15px }
 .profiles .button { border-radius: 6px; gap: 15px; padding: 0 21px; background: var(--red); color: #fff; letter-spacing: .04em }
 .profiles .button:hover { background: var(--dark-red) }
-.profiles :not(.button) svg,.honors svg { color: #8a8179 }
+.profiles :not(.button) svg { color: #8a8179 }
 
 /* Profile and research */
 .block { padding-block: clamp(52px,4.8vw,74px) }
@@ -137,9 +137,21 @@ html[lang=en] .bio p { line-height: 1.74 }
 .topic p { margin-top: 10px; font-size: 15px; line-height: 1.86; color: var(--muted); text-wrap: pretty }
 .topic:hover .drawing { transform: translateY(-3px) }
 
+/* Honors by year */
+#honors { padding-block: clamp(36px, 3.5vw, 54px) }
+.honors { margin-top: 24px; display: grid; grid-template-columns: 1fr 1fr; column-gap: clamp(38px, 5vw, 78px) }
+.award-year {
+  display: grid; grid-template-columns: 52px 1fr; align-items: baseline; gap: 18px;
+  border-top: 1px solid var(--rule); padding: 13px 0;
+}
+.award-year h3 { color: var(--red); font: 20px/1.4 var(--serif); font-variant-numeric: tabular-nums }
+.award-year li { font-size: 15px; text-wrap: pretty }
+.award-year li + li { margin-top: 6px }
+
 /* Research projects and publications */
 [data-page=index] #projects { background: #fbfaf8; border-block: 1px solid #f0ece6 }
-#honors { padding-block: clamp(36px, 3.5vw, 54px) }
+.detail #projects .section-bar { margin-bottom: 24px }
+#project-count { white-space: nowrap }
 .catalog-tools,.list-foot,.paper-summary,.search-controls,.keyword { display: flex; align-items: center }
 .catalog-tools,.list-foot,.paper-summary { justify-content: space-between; gap: 14px; flex-wrap: wrap }
 .catalog-tools { margin: 28px 0 18px }
@@ -167,25 +179,25 @@ html[lang=zh-CN] .translation { display: none }
 .papers li[lang=zh-CN] h3 { font-family: var(--sans); font-size: 18px; line-height: 1.6 }
 .section-bar { display: flex; justify-content: space-between; align-items: center; gap: 14px }
 .more { font-size: 15px; color: var(--red); white-space: nowrap; font-weight: 500; min-height: 40px }
-.more:hover,.honors a:hover { color: var(--dark-red); text-decoration: underline; text-underline-offset: 4px }
+.more:hover { color: var(--dark-red); text-decoration: underline; text-underline-offset: 4px }
 .filters { display: flex; gap: 6px; flex-wrap: wrap }
 .filters button { border-radius: 5px; padding: 6px 17px; font-size: 14.5px; color: #5d5751 }
 .filters button:hover { color: var(--red) }
 .filters button[aria-pressed=true] { color: var(--red); background: #f5e7e1; font-weight: 600 }
-.papers li { border-top: 1px solid var(--rule) }
-.papers a { display: grid; grid-template-columns: 125px 1fr 24px; align-items: start; gap: 24px; padding: 25px 0 }
+.papers li {
+  display: grid; grid-template-columns: 125px minmax(0,1fr); align-items: start; gap: 24px;
+  padding: 25px 0; border-top: 1px solid var(--rule); overflow-wrap: anywhere;
+}
 .venue { font-size: 14px; font-weight: 650; color: var(--red); letter-spacing: .02em; line-height: 1.85 }
 .venue time { display: block; font: 18px/1.7 var(--serif); color: var(--muted) }
+.rank { display: inline-block; margin-top: 6px; padding: 1px 7px; border-radius: 4px; font: 550 12px/1.65 var(--sans); background: #f8eee9 }
 .papers h3 { font: 600 20px/1.42 var(--serif); text-wrap: pretty }
 .papers p { margin-top: 8px; font-size: 14px; line-height: 1.65; color: var(--muted) }
 .papers strong { color: #39312b; font-weight: 650; white-space: nowrap }
-.papers svg { margin-top: 5px; color: #817870; transition: transform .2s }
-.papers a:hover svg { color: var(--red); transform: translate(2px,-2px) }
-.honors { margin-top: 16px }
-.honors li { display: flex; gap: 40px; align-items: baseline; padding: 12px 0; border-bottom: 1px solid var(--rule) }
-.honors li:last-child { padding-bottom: 0; border-bottom: 0 }
-.honors time { color: var(--red); font: 20px/1.4 var(--serif) }
-.honors a { width: fit-content }
+.papers .citation { margin-top: 5px; text-wrap: pretty; font-size: 13.5px }
+.citation cite { font-style: normal; color: #494039; font-weight: 500 }
+.citation :is(.dates,.pages,.doi) { display: inline-block; max-width: 100% }
+.citation .doi { font-size: 13px; color: #70675f }
 
 /* Standalone lists and return links */
 .selected .section-bar { margin-bottom: 24px }
@@ -247,6 +259,10 @@ html[lang=en] .topic p { text-align: left; line-height: 1.7 }
 @media (max-width: 1040px) {
   :root { --bar: 70px }
   .bar { flex-wrap: wrap }
+  nav { gap: 18px }
+  nav a { font-size: 14px }
+  .tools { margin-left: 19px; gap: 12px }
+  .award-year { gap: 8px }
 }
 @media (max-width: 760px) {
   .tools::before { display: none }
@@ -286,7 +302,7 @@ html[lang=en] .topic p { text-align: left; line-height: 1.7 }
   .topic { padding-inline: 20px }
   .topic h3 { font-size: 17px }
   .drawing { width: 42px; height: 42px }
-  .papers a { grid-template-columns: 98px 1fr 20px; gap: 18px }
+  .papers li { grid-template-columns: 108px minmax(0,1fr); gap: 18px }
   .contact-content { flex-direction: column; align-items: start; gap: 20px }
   .contact-content p { max-width: 660px }
 }
@@ -339,15 +355,15 @@ html[lang=en] .topic p { text-align: left; line-height: 1.7 }
   .list-foot { padding-top: 16px; gap: 6px 14px; font-size: 13px }
   .papers li[lang=zh-CN] h3 { font-size: 16px }
   .filters button { padding: 6px 10px; font-size: 14px }
-  .papers a { grid-template-columns: 1fr 20px; padding: 22px 0; gap: 5px 12px }
-  .papers a>div:nth-child(2) { grid-column: 1/-1 }
-  .papers svg { grid-column: 2; grid-row: 1; width: 17px; height: 17px; margin: 3px 0 0 auto }
+  .papers li { grid-template-columns: minmax(0,1fr); padding: 22px 0; gap: 6px }
+  .rank { margin: 0 0 0 8px; vertical-align: 1px }
   .papers h3 { font-size: 18px }
   .venue time { display: inline; color: inherit; font: inherit; margin-left: 4px }
   .papers p { font-size: 13px }
-  .honors { margin-top: 12px }
-  .honors li { gap: 20px; font-size: 15px }
-  .honors time { font-size: 17px }
+  .honors { margin-top: 18px; grid-template-columns: 1fr }
+  .award-year { grid-template-columns: 44px 1fr; gap: 12px; padding-block: 11px }
+  .award-year h3 { font-size: 18px }
+  .award-year li { font-size: 14px }
   .contact-content p { margin-top: 16px; font-size: 15px; line-height: 1.8 }
   .contact-content .email-line { font-size: 20px }
   .detail .page-title { font-size: 26px }
@@ -371,7 +387,6 @@ html[lang=en] .topic p { text-align: left; line-height: 1.7 }
 }
 @media (max-width: 525px) {
   .catalog-tools .filters { gap: 2px; justify-content: space-between }
-  #projects .filters { width: 100% }
   #publications .filters { width: 100% }
   #publications .filters button { font-size: clamp(12px,3.45vw,14px); padding: 8px 5px }
   .keyword { padding-inline: 8px; gap: 6px }
@@ -384,7 +399,7 @@ html[lang=en] .topic p { text-align: left; line-height: 1.7 }
   html[lang=en] :is(h2,.page-title) { font-size: 22px }
 }
 @media (max-width: 374px) {
-  #projects .filters button,#publications .filters button { padding-inline: 4px }
+  #publications .filters button { padding-inline: 4px }
   .period { font-size: 14px }
   .profiles { gap: 14px }
   .profiles .button { padding-inline: 12px }

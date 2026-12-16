@@ -88,22 +88,6 @@
     return count;
   }
 
-  function initProjects() {
-    const projects = [...document.querySelectorAll('[data-group]')];
-    const filters = [...document.querySelectorAll('[data-role]')];
-    let role = 'all';
-    function render() {
-      filters.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.role === role)));
-      filterList(projects, item => role === 'all' || item.dataset.group === role, '#project-count', 'project', '项');
-    }
-    filters.forEach(b => b.addEventListener('click', () => {
-      role = b.dataset.role;
-      render();
-    }));
-    language.addEventListener('click', render);
-    render();
-  }
-
   function initPublications() {
     const papers = [...document.querySelectorAll('#paper-list li')];
     const filters = [...document.querySelectorAll('[data-filter]')];
@@ -114,7 +98,9 @@
     const index = new Map(papers.map(paper => [paper, {
       areas: paper.dataset.area.split(' '),
       year: paper.querySelector('time').textContent,
-      text: normalize(paper.textContent + (paper.dataset.alias || ''))
+      text: normalize([paper.textContent, paper.dataset.alias,
+        ...Array.from(paper.querySelectorAll('[data-en]'), el => el.dataset.en)
+      ].join(' '))
     }]));
     const years = new Set([...index.values()].map(entry => entry.year));
     [...years].sort().reverse().forEach(value => year.add(new Option(value, value)));
@@ -122,7 +108,9 @@
     function render() {
       query.placeholder = english() ? 'Title, author or venue' : '题名、作者、会议或期刊';
       filters.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.filter === topic)));
-      const terms = query.value.trim().split(/\s+/).map(normalize).filter(Boolean);
+      // Keep a CCF grade together so “CCF A” cannot match an A in a title.
+      const terms = query.value.trim().replace(/\bccf\s+(a|b|c|t[12])\b/gi, 'ccf$1')
+        .split(/\s+/).map(normalize).filter(Boolean);
       const count = filterList(papers, paper => {
         const entry = index.get(paper);
         const selected = topic === 'selected' ? paper.hasAttribute('data-selected') : entry.areas.includes(topic);
@@ -155,7 +143,6 @@
     window.addEventListener('pageshow', render);
     render();
   }
-  if (page === 'projects') initProjects();
   if (page === 'publications') initPublications();
 
   const notice = document.querySelector('#notice');
