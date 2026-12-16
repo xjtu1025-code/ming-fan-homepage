@@ -9,7 +9,10 @@
   <link rel="icon" type="image/svg+xml" href="./assets/seal.svg">
   <link rel="preload" as="font" href="./assets/name.woff2?v=2" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./style.css?v=8">
+  <link rel="stylesheet" href="./visitors.css?v=1">
   <script defer src="./site.js?v=7"></script>
+  <script defer src="./assets/earth.js?v=1"></script>
+  <script defer src="./visitors.js?v=1"></script>
 </head>
 <body data-page="index">
   <a class="skip" href="#main" data-en="Skip to content">跳到正文</a>
@@ -86,6 +89,13 @@
               ORCID<svg aria-hidden="true"><use href="#external"/></svg>
             </a>
           </div>
+          <button class="visitors" id="visitors" type="button" aria-haspopup="dialog" aria-controls="visitor-dialog" hidden>
+            <canvas class="earth" width="180" height="180" aria-hidden="true"></canvas>
+            <span>
+              <span class="visitor-count"><span data-en="Home page views">首页累计访问</span> <strong id="view-count" aria-live="polite">…</strong><span id="view-unit" hidden>次</span></span>
+              <span class="visitor-link"><span data-en="Visitor map &amp; privacy">访客分布与隐私</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></span>
+            </span>
+          </button>
         </div>
       </div>
     </section>
@@ -275,6 +285,38 @@
       </div>
     </section>
   </main>
+  <dialog id="visitor-dialog" aria-labelledby="visitor-title">
+    <div class="visitor-header">
+      <h2 id="visitor-title" data-en="Visitor locations">访客分布</h2>
+      <form method="dialog"><button type="submit" aria-label="关闭" data-label="Close" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button></form>
+    </div>
+    <p id="visitor-summary" role="status"></p>
+    <div class="visitor-map">
+      <div>
+        <canvas class="earth" width="580" height="580" tabindex="0" role="img" aria-label="访客分布地球，可拖动或用方向键旋转" data-label="Visitor globe. Drag or use the arrow keys to rotate."></canvas>
+        <p data-en="Drag or use the arrow keys to rotate">拖动或使用方向键旋转地球</p>
+      </div>
+      <div class="region-panel">
+        <div class="region-labels"><span data-en="Country or region">国家或地区</span><span data-en="Views">访问次数</span></div>
+        <ol id="regions"></ol>
+        <p id="empty-region" data-en="No location data yet">暂无可定位的访问</p>
+      </div>
+    </div>
+    <div class="visitor-privacy">
+      <p data-en="Only home page loads count. Locations are estimated from IP addresses. VPNs and proxies may affect the results.">仅统计首页加载次数。圆点表示根据 IP 估算的访客位置，使用 VPN 或代理时可能有偏差。</p>
+      <details>
+        <summary data-en="How counting works and privacy settings">统计说明与隐私设置</summary>
+        <p data-en="Stats4U in Poland receives your IP address and browser information. This page shows aggregate views and approximate locations. It does not display IP addresses or request device location.">波兰的 Stats4U 会收到 IP 地址和浏览器信息。本站展示汇总次数和大致位置，不公开 IP 地址，也不请求设备定位。</p>
+        <p data-en="Stats4U retains IP addresses in server logs for up to 14 days, daily hashes for 2 days and aggregate reports for 400 days. Blocking the counter or disabling it here excludes future visits in this browser.">Stats4U 的服务器日志最多保留 IP 地址 14 天，每日哈希值保留 2 天，汇总报表保留 400 天。拦截或关闭统计后，此浏览器后续访问不计入统计。</p>
+        <a href="https://www.stats4u.net/en/privacy-embed" target="_blank" rel="noopener noreferrer" data-en="Stats4U privacy details">Stats4U 隐私说明</a>
+        <label><input type="checkbox" id="visits-off"> <span data-en="Disable statistics in this browser">在此浏览器关闭统计</span></label>
+        <p id="visitor-pref" role="status"></p>
+      </details>
+    </div>
+  </dialog>
+  <template id="counter-image">
+    <img src="https://www.stats4u.net/c/6209446113-980.png" alt="Visitor counter">
+  </template>
   <footer>
     <div class="wrap">
       <span>© Ming Fan <span aria-hidden="true">·</span> <span data-en="Xi’an Jiaotong University">西安交通大学</span></span>

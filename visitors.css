@@ -1,0 +1,67 @@
+/* Keep the visitor map with the profile, clear of the illustration. */
+.intro:has(.visitors:not([hidden])) { padding-block: 36px 34px }
+.visitors {
+  display: flex; align-items: center; gap: 16px; margin-top: 24px;
+  text-align: left; color: #443d36; font-size: 14px; border-radius: 5px;
+}
+.earth { display: block; width: 78px; height: auto; aspect-ratio: 1; border-radius: 50%; filter: drop-shadow(0 4px 5px #55453326) }
+.visitor-count,.visitor-link { display: flex; align-items: baseline; gap: 6px }
+.visitor-count strong { font: 500 28px/1.15 var(--serif); color: var(--red); font-variant-numeric: lining-nums tabular-nums }
+.visitor-count strong.pending { font: 14px/1.7 var(--sans); color: var(--muted) }
+.visitor-link { margin-top: 4px; color: var(--muted); font-size: 13px; align-items: center }
+.visitor-link svg { width: 13px; height: 13px; color: var(--red) }
+.visitors:hover .visitor-link { color: var(--red) }
+#visitor-dialog {
+  width: min(654px,92vw); max-height: 90vh; max-height: 90dvh; padding: 24px 28px;
+  border: 1px solid var(--rule); border-radius: 14px; background: #fffefa; color: var(--ink);
+  box-shadow: 0 16px 60px #27180930; overscroll-behavior: contain;
+}
+#visitor-dialog::backdrop { background: #241a1361 }
+body:has(#visitor-dialog[open]) { overflow: hidden }
+.visitor-header,.region-labels,#regions button { display: flex; align-items: center; justify-content: space-between }
+#visitor-title { font-size: 25px }
+.visitor-header button { width: 40px; height: 40px; margin-right: -8px; display: grid; place-items: center; border-radius: 50% }
+.visitor-header button:hover { background: #f5ede5 }
+#visitor-summary { font-size: 15px; margin-top: 6px }
+.visitor-map { display: grid; grid-template-columns: 1.15fr 1fr; gap: 26px; align-items: center; margin-block: 24px }
+.visitor-map .earth { width: min(100%,290px); margin: auto; cursor: grab; touch-action: none }
+.visitor-map .earth:active { cursor: grabbing }
+.visitor-map p,.visitor-privacy { color: var(--muted); font-size: 13px; line-height: 1.65 }
+.visitor-map p { text-align: center; margin-top: 14px }
+.region-panel { align-self: start; margin-top: 10px; min-width: 0 }
+.region-labels { color: var(--muted); border-bottom: 1px solid var(--rule); font-size: 13px; padding: 0 8px 8px }
+#regions { list-style: none; overflow-y: auto; max-height: 260px }
+#regions button { padding: 9px 8px; gap: 8px; width: 100%; text-align: left; font-size: 14px; border-bottom: 1px solid var(--rule) }
+#regions button:focus-visible { outline-offset: -2px }
+#regions button b { color: var(--red); font: 18px/1.35 var(--serif); font-variant-numeric: lining-nums tabular-nums }
+#regions button:is([aria-pressed=true],:hover) { background: #f7eee6; color: var(--red) }
+.visitor-privacy { border-top: 1px solid var(--rule); padding-top: 14px }
+.visitor-privacy summary,.visitor-privacy a { color: var(--red); cursor: pointer }
+.visitor-privacy details { margin-top: 6px }
+.visitor-privacy details p { margin-block: 7px }
+.visitor-privacy a { text-decoration: underline; text-underline-offset: 3px }
+.visitor-privacy label { display: flex; gap: 6px; align-items: center; margin-top: 8px; cursor: pointer; color: var(--ink) }
+.visitor-privacy input { accent-color: var(--red); height: 16px; width: 16px }
+@media (max-width: 1040px) {
+  .intro:has(.visitors:not([hidden])) { padding-block: 30px 26px }
+  .visitors { gap: 13px; margin-top: 18px }
+  .visitors .earth { width: 68px }
+}
+@media (max-width: 740px) {
+  .intro:has(.visitors:not([hidden])) { padding-block: 34px 10px }
+  .visitors { font-size: 13px; margin-top: 16px }
+  .visitors .earth { width: 62px }
+  .visitor-count strong { font-size: 24px }
+  .visitor-link { margin-top: 2px }
+}
+@media (max-width: 600px) {
+  #visitor-dialog { padding: 14px 18px }
+  .visitor-header { position: sticky; top: -14px; background: #fffefa; padding-block: 5px; z-index: 1 }
+  #visitor-title { font-size: 22px }
+  .visitor-map { grid-template-columns: 1fr; gap: 12px; margin-block: 16px }
+  .visitor-map .earth { width: min(100%,56vw,235px) }
+  #regions { max-height: 146px }
+  .region-panel { margin-top: 0 }
+  .visitor-map p { margin-top: 8px }
+  #visitor-summary { font-size: 14px; margin-top: 0 }
+}
