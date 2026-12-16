@@ -7,7 +7,7 @@
   <meta name="description" content="西安交通大学网络空间安全学院范铭 · 专利软著">
   <meta name="theme-color" content="#fcf9f4">
   <link rel="icon" type="image/svg+xml" href="./assets/seal.svg">
-  <link rel="stylesheet" href="./style.css?v=5">
+  <link rel="stylesheet" href="./style.css?v=6">
   <script defer src="./site.js?v=5"></script>
 </head>
 <body data-page="patents">
@@ -58,74 +58,321 @@
       <div class="section-bar">
         <h1 class="page-title" id="patents-heading"><span data-en="Patents &amp; Software Copyrights">专利软著</span><small lang="en">Patents &amp; Software Copyrights</small></h1>
       </div>
-      <h2 class="subhead" data-en="Invention patents">发明专利</h2>
-      <ol class="patent-list">
-        <li>
-          <a href="https://patents.google.com/patent/CN111913718B/zh" target="_blank" rel="noopener noreferrer">
-            <time>2022</time>
-            <div><h3 data-en="Binary function differential analysis based on basic block context">基于基本块上下文信息的二进制函数差分分析方法</h3><p>ZL 202010574982.0</p></div>
-            <svg aria-hidden="true"><use href="#external"/></svg>
-          </a>
-        </li>
-        <li>
-          <a href="https://patents.google.com/patent/CN112068844B/zh" target="_blank" rel="noopener noreferrer">
-            <time>2021</time>
-            <div><h3 data-en="Checking an app’s use of personal data against its privacy policy">面向隐私保护政策的APP隐私数据一致性行为分析方法</h3><p>ZL 202010943501.9</p></div>
-            <svg aria-hidden="true"><use href="#external"/></svg>
-          </a>
-        </li>
-        <li>
-          <a href="https://patents.google.com/patent/CN109542766B/zh" target="_blank" rel="noopener noreferrer">
-            <time>2020</time>
-            <div><h3 data-en="Large-scale program similarity detection and evidence generation using code mapping and lexical analysis">基于代码映射和词法分析的大规模程序相似性快速检测与证据生成方法</h3><p>ZL 201811237212.6</p></div>
-            <svg aria-hidden="true"><use href="#external"/></svg>
-          </a>
-        </li>
-        <li>
-          <a href="https://patents.google.com/patent/CN106203122B/zh" target="_blank" rel="noopener noreferrer">
-            <time>2019</time>
-            <div><h3 data-en="Detection of maliciously repackaged Android apps using sensitive subgraphs">基于敏感子图的安卓恶意重打包软件检测方法</h3><p>ZL 201610590632.7</p></div>
-            <svg aria-hidden="true"><use href="#external"/></svg>
-          </a>
-        </li>
-        <li>
-          <a href="https://patents.google.com/patent/US9652601B2/en" target="_blank" rel="noopener noreferrer">
-            <time>2017</time>
-            <div><h3 data-en="Method for plagiarism detection of multithreaded program based on thread slice birthmark">Method for plagiarism detection of multithreaded program based on thread slice birthmark</h3><p>US 9,652,601 B2</p></div>
-            <svg aria-hidden="true"><use href="#external"/></svg>
-          </a>
-        </li>
-        <li>
-          <a href="https://patents.google.com/patent/CN103870721B/zh" target="_blank" rel="noopener noreferrer">
-            <time>2016</time>
-            <div><h3 data-en="Multithreaded software plagiarism detection based on thread slice birthmarks">基于线程切片胎记的多线程软件抄袭检测方法</h3><p>ZL 201410076931.X</p></div>
-            <svg aria-hidden="true"><use href="#external"/></svg>
-          </a>
-        </li>
-        <li>
-          <a href="https://patents.google.com/patent/CN103577323B/zh" target="_blank" rel="noopener noreferrer">
-            <time>2016</time>
-            <div><h3 data-en="Software plagiarism detection using dynamic key instruction sequence birthmarks">基于动态关键指令序列胎记的软件抄袭检测方法</h3><p>ZL 201310449858.1</p></div>
-            <svg aria-hidden="true"><use href="#external"/></svg>
-          </a>
-        </li>
-        <li>
-          <a href="https://patents.google.com/patent/CN104077404B/zh" target="_blank" rel="noopener noreferrer">
-            <time>2015</time>
-            <div><h3 data-en="Online taxpayer identification using variable-length system call sequence birthmarks">基于变长系统调用序列胎记的报税人身份在线识别方法</h3><p>ZL 201410320245.2</p></div>
-            <svg aria-hidden="true"><use href="#external"/></svg>
-          </a>
-        </li>
-        <li>
-          <a href="https://patents.google.com/patent/CN104091283B/zh" target="_blank" rel="noopener noreferrer">
-            <time>2015</time>
-            <div><h3 data-en="Dynamic taxpayer authentication using stack operation birthmarks">基于栈操作胎记的报税人身份动态认证方法</h3><p>ZL 201410320243.3</p></div>
-            <svg aria-hidden="true"><use href="#external"/></svg>
-          </a>
-        </li>
-      </ol>
-      <h2 class="subhead" data-en="Software copyrights">软件著作权</h2>
-      <p class="copyright-note" data-en="No registration details are listed at present.">暂无公开的登记信息。</p>
+      <div class="ip-index" role="navigation" aria-label="按类别跳转" data-label="Jump to category">
+        <a href="#granted-patents"><span data-en="Granted patents">已授权专利</span> <span class="ip-count">23</span></a>
+        <a href="#pending-patents"><span data-en="Pending patents">已受理专利</span> <span class="ip-count">9</span></a>
+        <a href="#registered-software"><span data-en="Registered software">已授权软著</span> <span class="ip-count">3</span></a>
+        <a href="#pending-software"><span data-en="Pending software">申请中软著</span> <span class="ip-count">2</span></a>
+      </div>
+
+      <section class="ip-group" id="granted-patents" aria-labelledby="granted-patents-heading">
+        <h2 class="subhead" id="granted-patents-heading" data-en="Granted patents">已授权专利</h2>
+        <ol class="patent-list">
+          <li>
+            <div class="record-date"><time datetime="2026-11-06">2026.11.06</time> <span data-en="Granted">授权公告</span></div>
+            <div>
+              <h3 data-en="Defending against backdoor attacks in federated learning">一种面向联邦学习后门攻击的防御方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> <strong>范铭</strong>、李成峻、张园惠、王海军、刘烃</p>
+              <p class="record-data"><span><span data-en="Patent no.">专利号</span> ZL 202410242568.8</span> <span><span data-en="Published">申请公开</span> <time datetime="2024-05-14">2024.05.14</time></span> <a href="https://patents.google.com/patent/CN118036770B/zh" target="_blank" rel="noopener noreferrer"><span data-en="Grant publication">授权公告号</span> CN118036770B<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2026-08-21">2026.08.21</time> <span data-en="Granted">授权公告</span></div>
+            <div>
+              <h3 data-en="Detecting violations in the presentation of mini-program privacy policies">一种小程序隐私保护政策展示性违规检测方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> <strong>范铭</strong>、陶俊杰、王寅、晋武侠、刘烃</p>
+              <p class="record-data"><span><span data-en="Patent no.">专利号</span> ZL 202310734608.6</span> <span><span data-en="Published">申请公开</span> <time datetime="2023-09-29">2023.09.29</time></span> <a href="https://patents.google.com/patent/CN116821960B/zh" target="_blank" rel="noopener noreferrer"><span data-en="Grant publication">授权公告号</span> CN116821960B<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2026-04-03">2026.04.03</time> <span data-en="Granted">授权公告</span></div>
+            <div>
+              <h3 data-en="Modeling and identifying coupling interfaces between upstream and downstream software systems">一种上下游软件系统间耦合面的建模与识别方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> 晋武侠、戴铱彤、郑建国、刘烃、<strong>范铭</strong></p>
+              <p class="record-data"><span><span data-en="Patent no.">专利号</span> ZL 202211282351.7</span> <span><span data-en="Published">申请公开</span> <time datetime="2023-01-31">2023.01.31</time></span> <a href="https://patents.google.com/patent/CN115658031B/zh" target="_blank" rel="noopener noreferrer"><span data-en="Grant publication">授权公告号</span> CN115658031B<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2026-03-20">2026.03.20</time> <span data-en="Granted">授权公告</span></div>
+            <div>
+              <h3 data-en="Detecting patch presence using key basic blocks">基于关键基本块的补丁存在检测方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> 徐茜、闫峥、郑庆华、贾昂、周朝晖、<strong>范铭</strong>、刘烃</p>
+              <p class="record-data"><span><span data-en="Patent no.">专利号</span> ZL 202210904191.9</span> <span><span data-en="Published">申请公开</span> <time datetime="2022-10-11">2022.10.11</time></span> <a href="https://patents.google.com/patent/CN115168855B/zh" target="_blank" rel="noopener noreferrer"><span data-en="Grant publication">授权公告号</span> CN115168855B<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2026-01-02">2026.01.02</time> <span data-en="Granted">授权公告</span></div>
+            <div>
+              <h3 data-en="Third-party library detection in mini-programs">一种面向小程序的第三方库检测方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> <strong>范铭</strong>、石吉飞、王寅、鄢子强、陶俊杰、刘峻峰、晋武侠、刘烃</p>
+              <p class="record-data"><span><span data-en="Patent no.">专利号</span> ZL 202310043849.6</span> <span><span data-en="Published">申请公开</span> <time datetime="2023-05-05">2023.05.05</time></span> <a href="https://patents.google.com/patent/CN116070208B/zh" target="_blank" rel="noopener noreferrer"><span data-en="Grant publication">授权公告号</span> CN116070208B<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2025-12-12">2025.12.12</time> <span data-en="Granted">授权公告</span></div>
+            <div>
+              <h3 data-en="Static taint flow analysis for mini-programs">面向小程序的一种静态污点数据流分析方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> <strong>范铭</strong>、刘峻峰、陶俊杰、石吉飞、鄢子强、王寅、晋武侠、刘烃</p>
+              <p class="record-data"><span><span data-en="Patent no.">专利号</span> ZL 202310133974.6</span> <span><span data-en="Published">申请公开</span> <time datetime="2023-04-11">2023.04.11</time></span> <a href="https://patents.google.com/patent/CN115952504B/zh" target="_blank" rel="noopener noreferrer"><span data-en="Grant publication">授权公告号</span> CN115952504B<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2025-10-03">2025.10.03</time> <span data-en="Granted">授权公告</span></div>
+            <div>
+              <h3 data-en="Early detection of cryptocurrency mining traffic through knowledge distillation">一种基于知识蒸馏的挖矿流量早期检测方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> <strong>范铭</strong>、王征帆、张晰程、张园惠、王乐、刘烃</p>
+              <p class="record-data"><span><span data-en="Patent no.">专利号</span> ZL 202510050375.7</span> <span><span data-en="Published">申请公开</span> <time datetime="2025-04-29">2025.04.29</time></span> <a href="https://patents.google.com/patent/CN119906656B/zh" target="_blank" rel="noopener noreferrer"><span data-en="Grant publication">授权公告号</span> CN119906656B<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2025-07-25">2025.07.25</time> <span data-en="Granted">授权公告</span></div>
+            <div>
+              <h3 data-en="Detecting mini-program clones through complex network analysis">一种基于复杂网络分析的小程序克隆检测方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> <strong>范铭</strong>、鄢子强、王寅、石吉飞、刘峻峰、陶俊杰、刘烃、晋武侠</p>
+              <p class="record-data"><span><span data-en="Patent no.">专利号</span> ZL 202310045745.9</span> <span><span data-en="Published">申请公开</span> <time datetime="2023-04-28">2023.04.28</time></span> <a href="https://patents.google.com/patent/CN116028112B/zh" target="_blank" rel="noopener noreferrer"><span data-en="Grant publication">授权公告号</span> CN116028112B<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2024-09-17">2024.09.17</time> <span data-en="Granted">授权公告</span></div>
+            <div>
+              <h3 data-en="Software architecture recovery using adaptive grid partitioning and clustering">一种基于自适应网格划分聚类的软件架构恢复方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> 晋武侠、董思远、刘烃、<strong>范铭</strong>、戴铱彤</p>
+              <p class="record-data"><span><span data-en="Patent no.">专利号</span> ZL 202210074711.8</span> <span><span data-en="Published">申请公开</span> <time datetime="2022-05-03">2022.05.03</time></span> <a href="https://patents.google.com/patent/CN114428632B/zh" target="_blank" rel="noopener noreferrer"><span data-en="Grant publication">授权公告号</span> CN114428632B<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2024-09-13">2024.09.13</time> <span data-en="Granted">授权公告</span></div>
+            <div>
+              <h3 data-en="Analysis of implicit dependency patterns using CPG+ graphs">一种基于CPG+图的隐式依赖模式分析方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> 晋武侠、周瑞彪、刘烃、<strong>范铭</strong>、刘杨、钟定洪</p>
+              <p class="record-data"><span><span data-en="Patent no.">专利号</span> ZL 202210647102.7</span> <span><span data-en="Published">申请公开</span> <time datetime="2022-08-09">2022.08.09</time></span> <a href="https://patents.google.com/patent/CN114879974B/zh" target="_blank" rel="noopener noreferrer"><span data-en="Grant publication">授权公告号</span> CN114879974B<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2024-03-19">2024.03.19</time> <span data-en="Granted">授权公告</span></div>
+            <div>
+              <h3 data-en="System and method for detecting and generating discriminatory text samples using interpretable models">一种基于可解释模型的文本歧视性样本检测生成系统与方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> <strong>范铭</strong>、魏闻英、刘烃、晋武侠、魏佳利、陶俊杰</p>
+              <p class="record-data"><span><span data-en="Patent no.">专利号</span> ZL 202111584810.2</span> <span><span data-en="Published">申请公开</span> <time datetime="2022-03-25">2022.03.25</time></span> <a href="https://patents.google.com/patent/CN114238661B/zh" target="_blank" rel="noopener noreferrer"><span data-en="Grant publication">授权公告号</span> CN114238661B<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2024-02-06">2024.02.06</time> <span data-en="Granted">授权公告</span></div>
+            <div>
+              <h3 data-en="Detecting word-level adversarial examples in text">词级文本对抗样本检测方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> <strong>范铭</strong>、王晨旭、曹慧、魏闻英、陶俊杰、刘烃</p>
+              <p class="record-data"><span><span data-en="Patent no.">专利号</span> ZL 202111496214.9</span> <span><span data-en="Published">申请公开</span> <time datetime="2022-03-11">2022.03.11</time></span> <a href="https://patents.google.com/patent/CN114169443B/zh" target="_blank" rel="noopener noreferrer"><span data-en="Grant publication">授权公告号</span> CN114169443B<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2022-05-20">2022.05.20</time> <span data-en="Granted">授权公告</span></div>
+            <div>
+              <h3 data-en="Detecting backdoor attacks on recurrent neural networks using interpretable models">基于可解释模型的循环神经网络后门攻击检测方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> <strong>范铭</strong>、司梓良、刘烃、魏闻英、魏佳利</p>
+              <p class="record-data"><span><span data-en="Patent no.">专利号</span> ZL 202010936181.4</span> <span><span data-en="Published">申请公开</span> <time datetime="2020-12-25">2020.12.25</time></span> <a href="https://patents.google.com/patent/CN112132262B/zh" target="_blank" rel="noopener noreferrer"><span data-en="Grant publication">授权公告号</span> CN112132262B<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2022-05-20">2022.05.20</time> <span data-en="Granted">授权公告</span></div>
+            <div>
+              <h3 data-en="Detecting adversarial examples using interpretable regions">一种可解释区域引导的对抗样本检测方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> <strong>范铭</strong>、魏佳利、刘烃、徐茜、贾昂、魏闻英</p>
+              <p class="record-data"><span><span data-en="Patent no.">专利号</span> ZL 202010858301.3</span> <span><span data-en="Published">申请公开</span> <time datetime="2021-05-25">2021.05.25</time></span> <a href="https://patents.google.com/patent/CN112836716B/zh" target="_blank" rel="noopener noreferrer"><span data-en="Grant publication">授权公告号</span> CN112836716B<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2022-02-11">2022.02.11</time> <span data-en="Granted">授权公告</span></div>
+            <div>
+              <h3 data-en="Binary function differential analysis based on basic block context">基于基本块上下文信息的二进制函数差分分析方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> <strong>范铭</strong>、徐一飞、刘烃</p>
+              <p class="record-data"><span><span data-en="Patent no.">专利号</span> ZL 202010574982.0</span> <span><span data-en="Published">申请公开</span> <time datetime="2020-11-10">2020.11.10</time></span> <a href="https://patents.google.com/patent/CN111913718B/zh" target="_blank" rel="noopener noreferrer"><span data-en="Grant publication">授权公告号</span> CN111913718B<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2021-09-07">2021.09.07</time> <span data-en="Granted">授权公告</span></div>
+            <div>
+              <h3 data-en="Checking an app’s use of personal data against its privacy policy">面向隐私保护政策的APP隐私数据一致性行为分析方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> <strong>范铭</strong>、王寅、刘烃</p>
+              <p class="record-data"><span><span data-en="Patent no.">专利号</span> ZL 202010943501.9</span> <span><span data-en="Published">申请公开</span> <time datetime="2020-12-11">2020.12.11</time></span> <a href="https://patents.google.com/patent/CN112068844B/zh" target="_blank" rel="noopener noreferrer"><span data-en="Grant publication">授权公告号</span> CN112068844B<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2020-08-18">2020.08.18</time> <span data-en="Granted">授权公告</span></div>
+            <div>
+              <h3 data-en="Large-scale program similarity detection and evidence generation using code mapping and lexical analysis">基于代码映射和词法分析的大规模程序相似性快速检测与证据生成方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> 刘烃、贾昂、徐茜、<strong>范铭</strong>、魏闻英、楼隽真</p>
+              <p class="record-data"><span><span data-en="Patent no.">专利号</span> ZL 201811237212.6</span> <span><span data-en="Published">申请公开</span> <time datetime="2019-03-29">2019.03.29</time></span> <a href="https://patents.google.com/patent/CN109542766B/zh" target="_blank" rel="noopener noreferrer"><span data-en="Grant publication">授权公告号</span> CN109542766B<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2019-02-05">2019.02.05</time> <span data-en="Granted">授权公告</span></div>
+            <div>
+              <h3 data-en="Detection of maliciously repackaged Android apps using sensitive subgraphs">基于敏感子图的安卓恶意重打包软件检测方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> 刘均、刘烃、<strong>范铭</strong>、郑庆华、陈天一、刘恒、农春崯、田振洲、庄尔悦</p>
+              <p class="record-data"><span><span data-en="Patent no.">专利号</span> ZL 201610590632.7</span> <span><span data-en="Published">申请公开</span> <time datetime="2016-12-07">2016.12.07</time></span> <a href="https://patents.google.com/patent/CN106203122B/zh" target="_blank" rel="noopener noreferrer"><span data-en="Grant publication">授权公告号</span> CN106203122B<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2017-05-16">2017.05.16</time> <span data-en="Granted">授权公告</span></div>
+            <div>
+              <h3 lang="en">Method for plagiarism detection of multithreaded program based on thread slice birthmark</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> Qinghua Zheng, Ting Liu, Jun Liu, <strong>Ming Fan</strong>, Zhenzhou Tian</p>
+              <p class="record-data"><span><span data-en="Published">申请公开</span> <time datetime="2016-08-25">2016.08.25</time></span> <a href="https://patents.google.com/patent/US9652601B2/en" target="_blank" rel="noopener noreferrer"><span data-en="Grant publication">授权公告号</span> US9652601B2<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2016-12-07">2016.12.07</time> <span data-en="Granted">授权公告</span></div>
+            <div>
+              <h3 data-en="Multithreaded software plagiarism detection based on thread slice birthmarks">基于线程切片胎记的多线程软件抄袭检测方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> 郑庆华、刘均、<strong>范铭</strong>、田振洲、刘烃、杨子江</p>
+              <p class="record-data"><span><span data-en="Patent no.">专利号</span> ZL 201410076931.X</span> <span><span data-en="Published">申请公开</span> <time datetime="2014-06-18">2014.06.18</time></span> <a href="https://patents.google.com/patent/CN103870721B/zh" target="_blank" rel="noopener noreferrer"><span data-en="Grant publication">授权公告号</span> CN103870721B<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2016-03-30">2016.03.30</time> <span data-en="Granted">授权公告</span></div>
+            <div>
+              <h3 data-en="Software plagiarism detection using dynamic key instruction sequence birthmarks">基于动态关键指令序列胎记的软件抄袭检测方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> 郑庆华、田振洲、刘烃、<strong>范铭</strong></p>
+              <p class="record-data"><span><span data-en="Patent no.">专利号</span> ZL 201310449858.1</span> <span><span data-en="Published">申请公开</span> <time datetime="2014-02-12">2014.02.12</time></span> <a href="https://patents.google.com/patent/CN103577323B/zh" target="_blank" rel="noopener noreferrer"><span data-en="Grant publication">授权公告号</span> CN103577323B<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2015-10-21">2015.10.21</time> <span data-en="Granted">授权公告</span></div>
+            <div>
+              <h3 data-en="Online taxpayer identification using variable-length system call sequence birthmarks">基于变长系统调用序列胎记的报税人身份在线识别方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> 郑庆华、田振洲、<strong>范铭</strong>、刘烃、庄尔悦</p>
+              <p class="record-data"><span><span data-en="Patent no.">专利号</span> ZL 201410320245.2</span> <span><span data-en="Published">申请公开</span> <time datetime="2014-10-01">2014.10.01</time></span> <a href="https://patents.google.com/patent/CN104077404B/zh" target="_blank" rel="noopener noreferrer"><span data-en="Grant publication">授权公告号</span> CN104077404B<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2015-07-08">2015.07.08</time> <span data-en="Granted">授权公告</span></div>
+            <div>
+              <h3 data-en="Dynamic taxpayer authentication using stack operation birthmarks">基于栈操作胎记的报税人身份动态认证方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> 刘烃、<strong>范铭</strong>、田振洲、郑庆华、刘均</p>
+              <p class="record-data"><span><span data-en="Patent no.">专利号</span> ZL 201410320243.3</span> <span><span data-en="Published">申请公开</span> <time datetime="2014-10-08">2014.10.08</time></span> <a href="https://patents.google.com/patent/CN104091283B/zh" target="_blank" rel="noopener noreferrer"><span data-en="Grant publication">授权公告号</span> CN104091283B<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="ip-group" id="pending-patents" aria-labelledby="pending-patents-heading">
+        <h2 class="subhead" id="pending-patents-heading" data-en="Pending patents">已受理专利</h2>
+        <ol class="patent-list">
+          <li>
+            <div class="record-date"><time datetime="2026-11-10">2026.11.10</time> <span data-en="Published">申请公开</span></div>
+            <div>
+              <h3 data-en="Dynamic GUI traversal testing for permission requests in mobile apps">面向权限触发的移动应用动态GUI遍历测试方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> <strong>范铭</strong>、吴若宇、朱祎蕊、刘烃</p>
+              <p class="record-data"><span><span data-en="Application no.">申请号</span> 202611313421.9</span> <span><span data-en="Filed">申请日</span> <time datetime="2026-08-27">2026.08.27</time></span> <a href="https://patents.google.com/patent/CN123068294A/zh" target="_blank" rel="noopener noreferrer"><span data-en="Publication no.">公开号</span> CN123068294A<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2026-11-06">2026.11.06</time> <span data-en="Published">申请公开</span></div>
+            <div>
+              <h3 data-en="Detecting the collection of user input using UI semantics">一种基于UI语义的用户输入数据收集检测方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> <strong>范铭</strong>、朱祎蕊、王征帆、刘烃</p>
+              <p class="record-data"><span><span data-en="Application no.">申请号</span> 202611214324.4</span> <span><span data-en="Filed">申请日</span> <time datetime="2026-08-11">2026.08.11</time></span> <a href="https://patents.google.com/patent/CN123049639A/zh" target="_blank" rel="noopener noreferrer"><span data-en="Publication no.">公开号</span> CN123049639A<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2026-10-30">2026.10.30</time> <span data-en="Published">申请公开</span></div>
+            <div>
+              <h3 data-en="Task-based minimization of mobile app traffic collection">面向任务的移动应用流量信息最小范围采集方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> <strong>范铭</strong>、齐瑞山、王乐、王海军</p>
+              <p class="record-data"><span><span data-en="Application no.">申请号</span> 202611287107.8</span> <span><span data-en="Filed">申请日</span> <time datetime="2026-08-24">2026.08.24</time></span> <a href="https://patents.google.com/patent/CN123020203A/zh" target="_blank" rel="noopener noreferrer"><span data-en="Publication no.">公开号</span> CN123020203A<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2026-10-27">2026.10.27</time> <span data-en="Published">申请公开</span></div>
+            <div>
+              <h3 data-en="Finding entry points to infinite authorization loops in mini-programs through dynamic interaction">基于动态交互的小程序授权死循环入口点查找方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> <strong>范铭</strong>、武子贤、刘烃</p>
+              <p class="record-data"><span><span data-en="Application no.">申请号</span> 202611305744.3</span> <span><span data-en="Filed">申请日</span> <time datetime="2026-08-26">2026.08.26</time></span> <a href="https://patents.google.com/patent/CN122987050A/zh" target="_blank" rel="noopener noreferrer"><span data-en="Publication no.">公开号</span> CN122987050A<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2026-06-12">2026.06.12</time> <span data-en="Published">申请公开</span></div>
+            <div>
+              <h3 data-en="Locating sensor-triggered advertising logic in mobile apps through static analysis">一种基于静态分析的移动应用传感器触发式广告逻辑定位方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> <strong>范铭</strong>、马博灿、仇召昱、刘烃</p>
+              <p class="record-data"><span><span data-en="Application no.">申请号</span> 202610265397.X</span> <span><span data-en="Filed">申请日</span> <time datetime="2026-03-05">2026.03.05</time></span> <a href="https://patents.google.com/patent/CN122195500A/zh" target="_blank" rel="noopener noreferrer"><span data-en="Publication no.">公开号</span> CN122195500A<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2026-05-15">2026.05.15</time> <span data-en="Published">申请公开</span></div>
+            <div>
+              <h3 data-en="Detecting unauthorized transmission of private data in Android apps">面向安卓应用的未授权隐私数据传输行为检测方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> <strong>范铭</strong>、仇召昱、马博灿、王海军、刘烃</p>
+              <p class="record-data"><span><span data-en="Application no.">申请号</span> 202610265370.0</span> <span><span data-en="Filed">申请日</span> <time datetime="2026-03-05">2026.03.05</time></span> <a href="https://patents.google.com/patent/CN122053203A/zh" target="_blank" rel="noopener noreferrer"><span data-en="Publication no.">公开号</span> CN122053203A<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2025-07-25">2025.07.25</time> <span data-en="Published">申请公开</span></div>
+            <div>
+              <h3 data-en="Data protection through trusted encryption and anomaly detection">基于可信加密机制和异常检测的数据安全防护方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> 刘烃、李成峻、<strong>范铭</strong>、张园惠、王云</p>
+              <p class="record-data"><span><span data-en="Application no.">申请号</span> 202510721204.2</span> <span><span data-en="Filed">申请日</span> <time datetime="2025-05-30">2025.05.30</time></span> <a href="https://patents.google.com/patent/CN120378204A/zh" target="_blank" rel="noopener noreferrer"><span data-en="Publication no.">公开号</span> CN120378204A<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2025-06-20">2025.06.20</time> <span data-en="Published">申请公开</span></div>
+            <div>
+              <h3 data-en="Data path consistency checks for endpoint devices">一种面向终端设备的数据路径一致性检测方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> <strong>范铭</strong>、李成峻、张园惠、王海军、王乐、刘烃</p>
+              <p class="record-data"><span><span data-en="Application no.">申请号</span> 202510249825.5</span> <span><span data-en="Filed">申请日</span> <time datetime="2025-03-04">2025.03.04</time></span> <a href="https://patents.google.com/patent/CN120180490A/zh" target="_blank" rel="noopener noreferrer"><span data-en="Publication no.">公开号</span> CN120180490A<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2023-12-22">2023.12.22</time> <span data-en="Published">申请公开</span></div>
+            <div>
+              <h3 data-en="Cloud–edge simulation system and method for industrial internet security monitoring">一种面向工业互联网安全监控的云边智能协同仿真系统及方法</h3>
+              <p class="inventors"><span class="field" data-en="Inventors">发明人</span> 刘杨、鲍远义、刘烃、王子骏、王玉、<strong>范铭</strong>、王云</p>
+              <p class="record-data"><span><span data-en="Application no.">申请号</span> 202311206467.7</span> <span><span data-en="Filed">申请日</span> <time datetime="2023-09-18">2023.09.18</time></span> <a href="https://patents.google.com/patent/CN117278422A/zh" target="_blank" rel="noopener noreferrer"><span data-en="Publication no.">公开号</span> CN117278422A<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="ip-group" id="registered-software" aria-labelledby="registered-software-heading">
+        <h2 class="subhead" id="registered-software-heading" data-en="Registered software">已授权软著</h2>
+        <ol class="software-list">
+          <li>
+            <div class="record-date"><time datetime="2026-06-08">2026.06.08</time> <span data-en="Registered">登记发证</span></div>
+            <div>
+              <h3 data-en="Platform for Detecting Improper Sensor-Triggered Ad Redirects in Mobile Apps (SSAR Analyzer) V1.0">移动应用传感器驱动的广告违规跳转检测平台 (SSAR Analyzer) V1.0</h3>
+              <p class="record-data"><span><span data-en="Registration no.">登记号</span> 2026SR0650031</span><span><span data-en="Copyright holder　Xi’an Jiaotong University">著作权人　西安交通大学</span></span></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2023-12-27">2023.12.27</time> <span data-en="Registered">登记发证</span></div>
+            <div>
+              <h3 data-en="Trusted Computing Platform for Data Privacy V1.0">数据隐私可信计算平台 V1.0</h3>
+              <p class="record-data"><span><span data-en="Registration no.">登记号</span> 2023SR1776079</span><span><span data-en="Copyright holder　Xi’an Jiaotong University">著作权人　西安交通大学</span></span></p>
+            </div>
+          </li>
+          <li>
+            <div class="record-date"><time datetime="2015-08-27">2015.08.27</time> <span data-en="Registered">登记发证</span></div>
+            <div>
+              <h3 data-en="Software Plagiarism Detection System Based on Dynamic Birthmarks (DBPD) V1.0">基于动态胎记的软件抄袭检测系统 (DBPD) V1.0</h3>
+              <p class="record-data"><span><span data-en="Registration no.">登记号</span> 2015SR166940</span><span><span data-en="Copyright holder　Xi’an Jiaotong University">著作权人　西安交通大学</span></span></p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="ip-group" id="pending-software" aria-labelledby="pending-software-heading">
+        <h2 class="subhead" id="pending-software-heading" data-en="Pending software">申请中软著</h2>
+        <ol class="software-list">
+          <li>
+            <div class="record-date"><span data-en="Pending">申请中</span></div>
+            <div><h3 data-en="Visual Analysis System for Mini-Program Privacy Compliance">小程序隐私合规可视化分析系统</h3></div>
+          </li>
+          <li>
+            <div class="record-date"><span data-en="Pending">申请中</span></div>
+            <div><h3 data-en="Intelligent Compliance Analysis of Permission Interaction Chains in Android Apps">Android应用权限交互链智能合规分析</h3></div>
+          </li>
+        </ol>
+      </section>
     </section>
   </main>
   <footer>

@@ -138,7 +138,7 @@ html[lang=en] .bio p { line-height: 1.74 }
 .topic:hover .drawing { transform: translateY(-3px) }
 
 /* Honors by year */
-#honors { border-top: 1px solid var(--rule); padding-block: clamp(36px, 3.5vw, 54px) }
+#honors { padding-block: clamp(30px, 3vw, 44px) }
 #toggle-honors[aria-expanded=false] .show-less,
 #toggle-honors[aria-expanded=true] .show-all { display: none }
 #toggle-honors[aria-expanded=true] svg { transform: rotate(180deg) }
@@ -152,7 +152,8 @@ html[lang=en] .bio p { line-height: 1.74 }
 .award-year li { font-size: 15px; text-wrap: pretty }
 .award-year li + li { margin-top: 6px }
 @media (min-width: 741px) {
-  .compact .award-year { grid-template-columns: 125px 1fr; gap: 24px }
+  .compact .award-year { grid-template-columns: 164px 1fr; gap: 25px; padding-block: 10px }
+  .compact .award-year h3 { font-size: 18px }
   .compact .award-year li { font-size: 16px }
 }
 
@@ -208,6 +209,11 @@ html[lang=zh-CN] .translation { display: none }
 .citation cite { font-style: normal; color: #494039; font-weight: 500 }
 .citation :is(.dates,.pages,.doi) { display: inline-block; max-width: 100% }
 .citation .doi { font-size: 13px; color: #70675f }
+.papers .paper-award {
+  display: flex; align-items: baseline; gap: 7px; margin-top: 9px;
+  color: #885109; font-weight: 600; font-size: 14px; line-height: 1.55;
+}
+.paper-award [aria-hidden] { font-size: 15px }
 
 /* Standalone lists and return links */
 .selected .section-bar { margin-bottom: 24px }
@@ -220,15 +226,32 @@ html[lang=zh-CN] .translation { display: none }
 .detail .page-title { font-size: 34px }
 .page-title small { align-self: baseline }
 .detail .projects li:last-child { padding-bottom: 0 }
-.patent-list li { border-top: 1px solid var(--rule) }
-.patent-list a { display: grid; grid-template-columns: 100px 1fr 24px; gap: 24px; padding: 19px 0; align-items: baseline }
-.patent-list time { color: var(--red); font: 18px/1.45 var(--serif) }
-.patent-list h3 { font-size: 17px; line-height: 1.5; font-weight: 600; overflow-wrap: anywhere }
-.patent-list p { color: var(--muted); font-size: 14px; margin-top: 5px }
-.patent-list svg { width: 17px; height: 17px; color: #817870; align-self: start; margin-top: 4px }
-.patent-list a:hover svg { color: var(--red) }
 .subhead { margin: 38px 0 16px; font-size: 21px; font-weight: 600; padding-left: 0; letter-spacing: 0 }
 .subhead::before { content: none }
+
+/* Patents and software registrations */
+.ip-index {
+  display: flex; flex-wrap: wrap; gap: 8px clamp(18px,3.3vw,58px);
+  margin-top: 22px; padding: 12px 0; border-block: 1px solid var(--rule);
+}
+.ip-index a { display: flex; gap: 9px; align-items: baseline; padding: 6px 0; font-size: 15px; font-weight: 550 }
+.ip-count { font: 17px/1.3 var(--serif); color: var(--red); font-variant-numeric: lining-nums tabular-nums }
+.ip-group { scroll-margin-top: 24px }
+.ip-group .subhead { margin-bottom: 14px }
+.ip-group li {
+  display: grid; grid-template-columns: 134px minmax(0,1fr); align-items: baseline;
+  gap: 24px; padding: 21px 0; border-top: 1px solid var(--rule);
+}
+.record-date { display: grid; gap: 3px; line-height: 1.5; font-size: 13px; color: var(--muted) }
+.record-date time { color: var(--red); font: 17px/1.5 var(--serif); font-variant-numeric: lining-nums tabular-nums }
+.ip-group h3 { font-size: 17px; line-height: 1.55; font-weight: 600; text-wrap: pretty; overflow-wrap: anywhere }
+.inventors { font-size: 14.5px; color: #49443f; margin-top: 7px }
+.inventors .field { margin-right: 5px; color: var(--muted) }
+.inventors strong { font-weight: 650; color: var(--ink); white-space: nowrap }
+.record-data { display: flex; flex-wrap: wrap; gap: 3px 24px; margin-top: 6px; color: var(--muted); font-size: 13.5px }
+.record-data a { color: var(--red) }
+.record-data a:hover { text-decoration: underline; text-underline-offset: 3px }
+.record-data svg { width: 13px; height: 13px; margin-left: 5px; vertical-align: -1px }
 .copyright-note { color: var(--muted); font-size: 15px }
 footer .cv { margin-left: auto }
 footer a { flex-shrink: 0 }
@@ -381,13 +404,17 @@ html[lang=en] .topic p { text-align: left; line-height: 1.7 }
   .breadcrumb { padding-top: 20px }
   .detail > .block:first-of-type { padding-top: 24px }
   .selected .section-bar { margin-bottom: 16px }
-  .patent-list a { grid-template-columns: 1fr 18px; gap: 6px; padding-block: 16px }
-  .patent-list svg { grid-column: 2; grid-row: 1 }
-  .patent-list a div { grid-column: 1 / -1 }
-  .patent-list h3 { font-size: 16px }
-  .patent-list time { font-size: 16px }
+  .ip-index { display: grid; grid-template-columns: 1fr 1fr; gap: 1px 18px; margin-top: 16px; padding: 9px 0 }
+  .ip-index a { font-size: 14px; gap: 7px; padding-block: 8px }
+  .ip-group li { grid-template-columns: 1fr; gap: 5px; padding-block: 17px }
+  .record-date { display: flex; align-items: baseline; gap: 9px }
+  .record-date time { font-size: 16px }
+  .ip-group h3 { font-size: 16px }
+  .inventors { font-size: 14px; margin-top: 6px }
+  .record-data { font-size: 13px; gap: 3px 14px }
+  .papers .paper-award { font-size: 13px }
   .subhead { margin-top: 28px; font-size: 19px; padding-left: 0 }
-  .patent-list h3,.projects h3 { text-wrap: balance }
+  .projects h3 { text-wrap: balance }
   footer .wrap { gap: 16px; font-size: 13px; flex-wrap: wrap }
 }
 @media (max-width: 600px) {
